@@ -62,13 +62,14 @@ The exam is 150 multiple-choice questions in 2 hours 30 minutes. (Verified.)
 
 ## 5. Bihar STET Paper II, Computer Science (code 226)
 
-The STET figures below come from unofficial mirrors of the 2026 notification and are not confirmed against the original.
+The [2026 portal notice, pp. 6–8](TRE5.0-Study-Pack/Syllabi/STET-2026-Portal-Advertisement.pdf#page=6) sets the exam rules. The [application form, p. 2](TRE5.0-Study-Pack/Syllabi/STET-2026-application-form-code-226-page-2.pdf#page=2) confirms the subject code. Syllabus sources rechecked 20 December 2026.
 
-- **Pattern:** 150 marks, with 100 for the subject and 50 for teaching and other skills (Art of Teaching 30; General Knowledge, Environmental Science, Mathematical Aptitude and Logical Reasoning 5 each). No negative marking. (Secondary.)
-- **Qualifying marks:** General 50% (75 of 150), BC 45.5%, EBC 42.5%, and 40% for SC/ST, PwD and women. You would need 75. (Secondary.)
-- **Age:** minimum 21; maximum 37 for unreserved men. (Secondary.)
-- **Fee in 2026:** Rs 960 for one paper (Secondary).
-- **Pass rates:** about 52% of Paper II candidates qualified in 2025. A STET pass is reported to be valid for life. (Secondary.)
+- **Pattern.** The 150-minute CBT awards 100 marks for Computer Science and 50 for teaching and other skills. Use the 2023 split of 30 for teaching and five each for GK, environmental science, mathematical aptitude and reasoning for practice.
+- **Qualifying marks.** General 50%, BC 45.5%, EBC 42.5%, SC/ST, PwD and women 40%, subject to the residency and category rules in sections 7 and 9. For the general category the threshold is 75/150 after normalization. There is no direct negative marking.
+- **Age.** As of 1 August 2026, the minimum was 21 and the upper limit for unreserved men was 37. See section 6 for relaxations.
+- **One-paper fee.** Section 8 lists ₹960 for general, EWS, BC and EBC candidates and ₹760 for SC, ST and PwD candidates, subject to section 9.
+- **Certificate.** The 2026 notice states lifetime validity in section 10.
+- **Pass rates.** About 52% of Paper II candidates reportedly qualified in 2025. (Secondary.)
 - **Computer Science qualifiers:** 10,180 (2023), 13,850 (2024), and 30,347 reported for 2025, which is unconfirmed. (Secondary.)
 
 ## 6. What happened in past rounds
@@ -105,19 +106,21 @@ Multiplying gives roughly 12%. Each factor is my judgment, so change them if you
 
 ## 8. Syllabus
 
-The STET 2026 notification points to the honours-level syllabus of Bihar's state universities and gives no unit list. The unit list below matches the 2023 STET syllabus mirror exactly, so treat it as a 2023 baseline and compare it against the next official syllabus.
+BSEB specifies the honours-level syllabus in force at Bihar’s state universities. The [2023 CS syllabus](TRE5.0-Study-Pack/Syllabi/STET-2023-Paper-II-CS-226.pdf) matches BSEB’s archived Paper II file. Use it to plan study. I found no 2026 unit list or explicit adoption of the old list. [Scope and evidence](TRE5.0-Study-Pack/Syllabi/Syllabus-and-scope.md)
 
 - **Technical units:** Digital Logic; Computer Organization; Programming and Data Structures; Algorithms; Operating Systems; DBMS; Networks; Software Engineering; Object-Oriented Programming; Web Development; Theory of Computation; Internet of Things; Artificial Intelligence; E-Commerce; Multimedia.
-- **TRE subject paper:** Class 11 to 12 SCERT/NCERT Computer Science (Python, SQL, programming) at the level of your degree.
+- **TRE subject paper.** Use [Bihar XI–XII CS](TRE5.0-Study-Pack/Resources/Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf#page=3) for C++, data structures, SQL, Boolean algebra and networks. Include NCERT Python. Prepare for the qualification-level questions in [actual BPSC booklets](TRE5.0-Study-Pack/Research/Past-paper-audit.md).
 - **STET teaching and other skills:** Bloom's taxonomy, teaching methods, lesson planning, assessment, ICT in teaching; plus general knowledge, environmental science, arithmetic and reasoning.
 - **TRE general studies:** elementary mathematics, general awareness, general science, Indian national movement, geography.
 
 ## 9. Study plan for 2027
 
+For daily work follow the [70-day timetable](TRE5.0-Study-Pack/START-HERE.md). The monthly outline below is a longer review plan.
+
 | Month | Technical focus |
 | --- | --- |
 | January | Digital Logic, Computer Organization |
-| February | Data structures, algorithms, OOP |
+| February | Data structures, algorithms and C++ OOP |
 | March | DBMS, Operating Systems |
 | April | Networks, Theory of Computation, Software Engineering |
 | May | Web, AI, IoT, E-Commerce, Multimedia |
@@ -169,8 +172,8 @@ Illustrative arithmetic only: basic Rs 32,000 plus DA at 63% (Rs 20,160) plus HR
 
 ## 13. What remains unverified, and sources
 
-- STET details come from unofficial mirrors; I did not see the original notification or a STET 2026 result.
-- The Computer Science syllabus for 2026 and for TRE is not published in the documents I read.
+- The 2026 portal notice is verified. This syllabus update did not check results.
+- The remaining syllabus gaps are a 2026 STET CS unit list, a statewide TRE 4 CS chapter list and the TRE 5 syllabus.
 - HRA, medical allowance and the pension rate are unconfirmed, and so is DA applicability.
 - Result counts for past rounds come from BPSC result PDFs that I did not read myself; I checked posts, carryover and one cut-off table.
 - I did not read pages 6 and 18 to 24 of Advt 15/2026.

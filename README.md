@@ -12,10 +12,11 @@ I’m using this repo to check what the boards actually published, study the top
 
 ## What the syllabus evidence says
 
-Checked **18 December 2026**.
+Checked **20 December 2026**. [Read the syllabus and topic checklist](TRE5.0-Study-Pack/Syllabi/Syllabus-and-scope.md).
 
-- **STET.** BSEB’s 2026 notice gives the Paper II framework. The newest detailed Computer Science outline I could verify was the 2023 BSEB syllabus through a third-party copy. Its 15 units are the working topic list. [STET syllabus evidence](TRE5.0-Study-Pack/Syllabi/Syllabus-and-scope.md#stet-paper-ii-computer-science-226)
-- **TRE.** BPSC’s TRE 4 advertisement 15/2026 gives the exam scope and marking rules. I couldn’t verify an official chapter-by-chapter CS syllabus for TRE 4 or TRE 5. The study list comes from the published scope, school CS material, and topics in official past papers. [TRE syllabus evidence](TRE5.0-Study-Pack/Syllabi/Syllabus-and-scope.md#bpsc-tre-classes-1112-computer-science) · [Past-paper audit](TRE5.0-Study-Pack/Research/Past-paper-audit.md)
+- **STET Paper II (226).** The [2026 notice, p. 6](TRE5.0-Study-Pack/Syllabi/STET-2026-Portal-Advertisement.pdf#page=6) specifies the honours syllabus in force at Bihar’s state universities. CS carries 100 marks and teaching and other skills carry 50. The [2023 syllabus](TRE5.0-Study-Pack/Syllabi/STET-2023-Paper-II-CS-226.pdf) matches the archived BSEB file byte for byte. It is the latest 15-unit list I could verify. I found no 2026 list or notice adopting those units unchanged.
+- **TRE Classes 11–12.** [TRE 4 advertisement 15/2026, pp. 14–16](TRE5.0-Study-Pack/Syllabi/TRE4-Advt-15-2026-BPSC.pdf#page=14) points to SCERT/NCERT and the required qualification level. I couldn’t verify a statewide CS chapter list for TRE 4 or a TRE 5 syllabus.
+- **What changes in practice.** Study C++ alongside NCERT Python. The [Bihar school syllabus](TRE5.0-Study-Pack/Resources/Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf#page=3) includes C++ and [TRE 2 tested it](TRE5.0-Study-Pack/Research/Past-paper-audit.md). Use the [BSEB 2027 school model paper](TRE5.0-Study-Pack/Resources/Bihar-school-CS/BSEB-Intermediate-2027-Computer-Science-Model-Paper.pdf#page=14) on Days 30 and 45. Save actual TRE papers for timed mocks.
 
 ## Where things are
 
@@ -24,6 +25,6 @@ Checked **18 December 2026**.
 | [`TRE5.0-Study-Pack/`](TRE5.0-Study-Pack/) | Study plan, workbook, resources, past papers, answer keys, and source links. |
 | [`TRE5.0-stat/`](TRE5.0-stat/) | Previous recruitment rounds, vacancies, results, and cutoffs. |
 | [`REPORT.md`](REPORT.md) and [`MANIFEST.csv`](MANIFEST.csv) | The original document collection and its verification notes. |
-| [`UNVERIFIED_MIRROR/`](UNVERIFIED_MIRROR/) | Third-party copies kept for reference where the original source could not be verified. |
+| [`UNVERIFIED_MIRROR/`](UNVERIFIED_MIRROR/) | Original third-party downloads. The [verification update](REPORT.md#syllabus-check-on-20-december-2026) identifies two copies matched to portal files. |
 
-Before applying or sitting an exam, check the notice for that round. Eligibility, dates, and marking rules can change. [BSEB secondary portal](https://secondary.biharboardonline.com/) · [BPSC notices](https://bpsc.bihar.gov.in/)
+Before applying or sitting an exam, check the notice for that round. Eligibility, dates, and marking rules can change. [STET portal](https://stetregistration.cbrt.co.in/) · [BSEB secondary portal](https://secondary.biharboardonline.com/) · [BPSC notices](https://bpsc.bihar.gov.in/)

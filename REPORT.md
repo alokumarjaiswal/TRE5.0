@@ -1,6 +1,14 @@
 # Bihar Computer Science teacher recruitment source collection
 
-Checked on 3–4 December 2026, India Standard Time. The folder is `/workspace/bihar_cs_teacher_sources`. It is in the writable cloud workspace. File paths below are relative to that folder.
+The original collection was checked on 3–4 December 2026, India Standard Time. The table below retains the original source classifications. The later checks appear here and in the notes column of [MANIFEST.csv](MANIFEST.csv).
+
+## Syllabus check on 20 December 2026
+
+- The [2026 registration portal advertisement](https://stetregistration.cbrt.co.in/STET%202026%20Advt.pdf#page=6) and [its archived copy](https://web.archive.org/web/20260818052829id_/https://stetregistration.cbrt.co.in/STET%202026%20Advt.pdf) match the eleven-page mirror by SHA-256. The printed PR number is blank. This match does not authenticate the separate numbered one-page scan. The [application form](https://stetregistration.cbrt.co.in/STET%20Application%20Form%202026.pdf#page=2) confirms CS code 226.
+- The [archived BSEB 2023 PDF](https://web.archive.org/web/20230830052714id_/https://bsebstet.com/Pdf/226-Computer%20Science.pdf) matches the original eight-page mirror and the study pack copy. The 2026 notice establishes the honours-level scope. I could not verify a later CS unit list or an explicit carry-forward.
+- BPSC’s [TRE 4 notice](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-152026-TRE-4.0_BPSC-20260922-dbsf04.pdf#page=14) identifies SCERT/NCERT. The [Bihar school curriculum extract](TRE5.0-Study-Pack/Resources/Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf) and [2027 school model paper](TRE5.0-Study-Pack/Resources/Bihar-school-CS/BSEB-Intermediate-2027-Computer-Science-Model-Paper.pdf) guide practice. No statewide TRE 4 CS chapter list or TRE 5 syllabus was verified.
+
+See the [integrated syllabus guide](TRE5.0-Study-Pack/Syllabi/Syllabus-and-scope.md) and [download manifest](TRE5.0-Study-Pack/Download-manifest.csv) for exact pages, links and checksums.
 
 ## Documents 1–6
 

@@ -36,7 +36,7 @@ li { margin: 5px 0; }
 nav#TOC { background: #eef7f7; padding: 11px 16px; border-radius: 5px; margin-bottom: 24px; }
 nav#TOC ul { padding-left: 24px; }
 code { white-space: normal; color: #123d50; }
-@media (max-width: 680px) { body { padding: 16px; margin: 0; } table { font-size: .91rem; } td, th { padding: 6px; } }
+@media (max-width: 680px) { body { overflow-wrap: anywhere; padding: 16px; margin: 0; } table { font-size: .91rem; } td, th { padding: 6px; } }
 @media print { body { max-width: none; margin: 0; padding: 0; } h2, h3 { break-after: avoid; } tr { break-inside: avoid; } nav#TOC { display: none; } }
 </style>
 </head>
@@ -61,9 +61,9 @@ TRE papers actually tested</a></li>
 <p><a href="Study-Planner.xlsx">Open study workbook</a> · <a href="Timetable.csv">Open timetable CSV</a> · <a href="Download-manifest.csv">View download manifest</a></p>
 <h1 id="bihar-stet--bpsc-tre--computer-science-study-plan">Bihar STET
 &amp; BPSC TRE · Computer Science study plan</h1>
-<p><strong>Verified 18 December 2026.</strong> This plan covers BSEB
-STET Paper II Computer Science (226) and BPSC TRE Computer Science for
-Classes 11–12. Start on your next available study day. The calendar
+<p><strong>Syllabi checked 20 December 2026.</strong> This plan covers
+BSEB STET Paper II Computer Science (226) and BPSC TRE Computer Science
+for Classes 11–12. Start on your next available study day. The calendar
 assumes four study hours on six days a week and some prior exposure to
 undergraduate CS. The workbook includes a 70-day schedule, a topic
 checklist and mock/error trackers.</p>
@@ -77,10 +77,10 @@ copies and the TRE 3 and TRE 2 booklets for timed sittings.</li>
 <li>Log each miss as a knowledge gap, bad trace/calculation, misread,
 poor guess or time loss. Mark the skills you can already do closed-book.
 Start Day 2 with yesterday’s misses and digital logic.</li>
-<li>Keep <strong>Syllabi/Syllabus-and-scope.md</strong> and
-<strong>Resources/One-source-per-topic.md</strong> open beside the
-workbook. Work from the subtopics and use the linked source to fill
-gaps.</li>
+<li>Keep the <a href="#syllabus-and-examination-scope">syllabus
+checklist</a> and <a href="#one-source-per-topic">topic
+guide</a> open beside the workbook. Work from the subtopics and use the
+linked source to fill gaps.</li>
 </ol>
 <h2 id="which-syllabus-to-use">Which syllabus to use</h2>
 <table>
@@ -94,30 +94,34 @@ gaps.</li>
 <tbody>
 <tr class="odd">
 <td>STET Paper II (226)</td>
-<td>BSEB’s 2026 PR 183 sets the degree-level framework and the 100 + 50
-paper. The newest detailed CS outline I could substantiate is the 2023
-BSEB-origin, eight-page Paper II syllabus, available through a mirror.
-The 2026 CS papers provide the best recent reality check.</td>
-<td>All 15 CS units in the detailed baseline, 30 Art of Teaching and 20
-other skills. Refresh the checklist when BSEB publishes a newer
-subject-specific syllabus. <a href="https://www.fastjobsearchers.com/pdf/notification/bihar-stet-notification-2026.pdf">2026
-notice mirror</a> · <a href="https://www.careerpower.in/blog/wp-content/uploads/2023/08/30114815/Bihar-STET-Paper-2-Computer-Science-Syllabus.pdf">2023
-detailed syllabus mirror</a></td>
+<td>The <a href="Syllabi/STET-2026-Portal-Advertisement.pdf#page=6">2026
+notice, p. 6</a> sets the Bihar state university honours level and
+confirms 100 subject marks plus 50 for teaching and other skills. The <a href="Syllabi/STET-2026-application-form-code-226-page-2.pdf#page=2">application
+form, p. 2</a> confirms code 226.</td>
+<td>Use the <a href="Syllabi/STET-2023-Paper-II-CS-226.pdf">archived
+BSEB 2023 syllabus</a> for the 15 units and the 30/20 practice split. It
+is the latest detailed list verified. Check your coverage against the
+two 2026 papers.</td>
 </tr>
 <tr class="even">
 <td>TRE Classes 11–12 CS</td>
-<td>BPSC’s operative TRE 4 advertisement 15/2026, printed pp. 14–16,
-gives the scope and marking scheme. The 29 September corrigendum
-addresses vacancies. I couldn’t verify a separate official chapter list
-for statewide Classes 11–12 CS or a TRE 5 syllabus.</td>
-<td>Use both Classes XI–XII school CS and the shared degree-level core.
-Two official past papers contain material well beyond school Python and
-SQL. Protect GS time from Week 1. <a href="https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-152026-TRE-4.0_BPSC-20260922-dbsf04.pdf">BPSC
-advertisement</a> · <a href="https://bpsc.bihar.gov.in/syllabus/">BPSC
-syllabus index</a></td>
+<td><a href="Syllabi/TRE4-Advt-15-2026-BPSC.pdf#page=14">TRE 4
+advertisement 15/2026, pp. 14–16</a> specifies SCERT/NCERT with the
+standard set by the prescribed qualification. No separate statewide TRE
+4 CS chapter list or TRE 5 syllabus was verified.</td>
+<td>Use <a href="Resources/Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf#page=3">Bihar
+XI–XII CS</a> for C++, data structures, SQL, Boolean logic and networks.
+Retain NCERT Python and the degree-level topics tested by BPSC. Protect
+GS time from Week 1.</td>
 </tr>
 </tbody>
 </table>
+<p><strong>If you already started, keep your place.</strong> Check NCERT
+XI chapters 2, 1, 4 and 3 on Days 2, 6, 8 and 39 respectively. On Days
+29–30, trace C++ object lifetimes and inheritance. On Days 44–45, review
+both school syllabi. Use <a href="Resources/Bihar-school-CS/BSEB-Intermediate-2027-Computer-Science-Model-Paper.pdf#page=14">BSEB’s
+2027 school model paper</a> for Q39–44 on Day 30 and Q45–52 on Day 45.
+Keep these short drills separate from your TRE mock scores.</p>
 <p>STET is the eligibility gate for this route. TRE awards selection
 through competitive merit. BPSC’s 20 November 2026 calendar listed TRE 4
 without an exam date. If you’re preparing for a later round, use the
@@ -224,7 +228,7 @@ search/logic problems.</td>
 </tr>
 <tr class="odd">
 <td>7</td>
-<td>Multimedia and XI–XII Python/SQL/network audit</td>
+<td>Multimedia and XI–XII C++, Python, SQL and network review</td>
 <td>First full TRE sitting. Convert each repeat mistake into a short
 drill.</td>
 </tr>
@@ -291,11 +295,11 @@ minutes to resolve flagged items and audit rows. Adjust after two mocks.
 Answer dependable questions first. If you have made no progress after
 around 60–90 seconds, flag the row and return on pass two. Check
 question-to-row alignment at block boundaries and fill E for remaining
-skips under the current rule. For STET, the 2026 PR 183 gives no direct
-per-wrong deduction and includes a normalization caution. Track raw
-accuracy and use the applicable official instructions for each sitting.
-<a href="https://www.fastjobsearchers.com/pdf/notification/bihar-stet-notification-2026.pdf">STET
-2026 notice mirror</a></p>
+skips under the current rule. For STET, the 2026 advertisement specifies
+no direct penalty for wrong answers and explains how normalization
+affects qualification. Track raw accuracy and use the applicable
+official instructions for each sitting. <a href="Syllabi/STET-2026-Portal-Advertisement.pdf#page=8">STET 2026
+notice, p. 8</a></p>
 <p><strong>Use practice targets.</strong> First reach 85/120 TRE net,
 then target at least 95/120 across three fresh papers. A stretch split
 is 68/80 CS and 32/40 GS. For qualifying language aim for around 18/30
@@ -341,30 +345,38 @@ adjust the first four weeks. After each full mock, bring the section
 scores, number of high-confidence misses and any unintended blanks.</p>
 <h1 id="syllabus-and-examination-scope">Syllabus and examination
 scope</h1>
-<p><strong>Verification date 18 December 2026.</strong> The attached
-career guide provided a starting point for finding documents. The
-evidence below comes from notices, syllabus files and actual papers
-checked for this pack. The compact scope and timetable are study tools.
-For exact wording, use the referenced documents.</p>
+<p><strong>Checked 20 December 2026.</strong> Use the 2026 notices for
+the scope and marking rules for those rounds. The unit checklist and
+timetable below are for preparation. Recheck the next recruitment notice
+before carrying any rules forward.</p>
 <h2 id="stet-paper-ii-computer-science-226">STET Paper II Computer
 Science (226)</h2>
+<p><strong>What BSEB prescribed in 2026.</strong> The <a href="https://stetregistration.cbrt.co.in/STET%202026%20Advt.pdf#page=6">registration
+portal advertisement</a>, page 6, section 3, specifies the honours-level
+syllabus in force at Bihar’s state universities. The <a href="https://stetregistration.cbrt.co.in/STET%20Application%20Form%202026.pdf#page=2">application
+form</a>, page 2, lists Computer Science as Paper II subject
+<strong>226</strong>. <a href="Syllabi/STET-2026-Portal-Advertisement.pdf#page=6">Local
+advertisement</a> · <a href="Syllabi/STET-2026-application-form-code-226-page-2.pdf#page=2">Local
+application form</a> · <a href="https://web.archive.org/web/20260818052829id_/https://stetregistration.cbrt.co.in/STET%202026%20Advt.pdf">August
+archive of the advertisement</a></p>
+<blockquote>
+<p>पेपर–II (उच्च माध्यमिक) के तहत आने वाले विषयों के लिए राज्य के विश्वविद्यालयों में
+लागू स्नातक (प्रतिष्ठा) स्तरीय पाठ्यक्रम।</p>
+</blockquote>
 <ul>
-<li><strong>Current framework.</strong> Numbered 2026 PR 183 says Paper
-II is at graduation (honours) level with questions based on the
-prescribed level/syllabus. It gives 150 objective questions in 150
-minutes, 100 from the subject and 50 on teaching and other skills. One
-mark per correct answer, with no direct negative marking. The notice
-cautions that normalization may affect the result where many answers are
-wrong. <a href="https://www.fastjobsearchers.com/pdf/notification/bihar-stet-notification-2026.pdf">2026
-numbered BSEB notice, third-party copy</a></li>
-<li><strong>Detailed syllabus.</strong> The latest dated chapter-level
-file I could substantiate is the eight-page BSEB-origin 2023 syllabus
-for Paper II 226. Career Power and Adda host byte-identical copies. The
-Adda copy linked as a later syllabus sits in its Aug 2023 directory. The
-pack supplies the full PDF and a condensed checklist. No separately
-issued 2026 or 2027 CS chapter list was verified. <a href="https://www.careerpower.in/blog/wp-content/uploads/2023/08/30114815/Bihar-STET-Paper-2-Computer-Science-Syllabus.pdf">Career
-Power copy</a> · <a href="https://www.adda247.com/jobs/wp-content/uploads/sites/13/2023/08/26142452/Bihar-STET-Syllabus-Paper-II-226-Computer-Science.pdf">Adda&#39;s
-copy</a></li>
+<li><strong>Paper and scoring.</strong> Section 4 assigns 100 marks to
+CS and 50 to teaching and other skills. Sections 11–12 on <a href="Syllabi/STET-2026-Portal-Advertisement.pdf#page=8">page 8</a>
+specify 150 minutes, no direct deduction for wrong answers, and
+qualification by normalized score. BSEB cautions that many wrong answers
+can affect normalization. Its example shows why a general-category raw
+76/150 can still fall short if normalized to 74.90.</li>
+<li><strong>Latest verified unit list.</strong> The <a href="https://web.archive.org/web/20230831073616/https://bsebstet.com/">2023
+BSEB portal</a> links Computer Science under Paper II. The <a href="https://web.archive.org/web/20230830052714id_/https://bsebstet.com/Pdf/226-Computer%20Science.pdf">archived
+eight-page PDF</a> matches the <a href="Syllabi/STET-2023-Paper-II-CS-226.pdf">local syllabus</a> byte for
+byte. Use the 15 units below as a baseline. The 2026 advertisement
+supplies no separate CS list. The 2023–25 reference in section 6(ङ)
+concerns age relaxation. I found no notice adopting the 2023 units
+unchanged for 2026.</li>
 <li><strong>Recency check.</strong> Two different 2026 CS sittings show
 100 subject questions followed by the teaching and other-skills portion.
 Public mirrors include the response-sheet key as displayed after the
@@ -372,14 +384,14 @@ exam. The fresh papers can test whether the 2023 checklist leaves gaps.
 <a href="https://www.adda247.com/teaching-jobs-exam/bihar-stet-question-paper-2026/">2026
 exam paper mirrors</a> · <a href="https://x.com/officialbseb/status/2129211261401678193">BSEB
 answer-key notice post</a></li>
-<li><strong>2026 thresholds.</strong> The numbered notice lists general
-50%, BC 45.5%, EBC 42.5%, and SC/ST/PwD/women 40% where the applicable
-concession is available. Use BSEB’s normalized outcome and the current
-category rules for your application. <a href="https://www.fastjobsearchers.com/pdf/notification/bihar-stet-notification-2026.pdf">2026
-numbered notice mirror</a></li>
+<li><strong>2026 thresholds.</strong> <a href="Syllabi/STET-2026-Portal-Advertisement.pdf#page=7">Page 7, section
+7</a> lists general 50%, BC 45.5%, EBC 42.5%, and SC/ST/PwD/women 40%.
+Check section 9 on page 8 for Bihar residency restrictions on
+concessions.</li>
 </ul>
 <h3 id="the-15-unit-technical-checklist">The 15-unit technical
 checklist</h3>
+<p>Source for all 15 units and the practice split below is the <a href="Syllabi/STET-2023-Paper-II-CS-226.pdf">2023 BSEB syllabus</a>.</p>
 <table>
 <thead>
 <tr class="header">
@@ -491,19 +503,25 @@ video/standards, production, broadcasting and new media.</td>
 </tr>
 </tbody>
 </table>
+<h3 id="teaching-and-other-skills">Teaching and other skills</h3>
+<p>The 2026 notice confirms 50 marks combined. The 30/20 breakdown below
+comes from the 2023 syllabus.</p>
 <p><strong>Art of Teaching (30).</strong> Teaching and learning
 processes, teaching and instructional objectives/Bloom taxonomy,
 teaching methods, lesson plans, microteaching and instructional
 analysis, classroom environment, textbook and library, teacher
 qualities, assessment and evaluation, curriculum, influences on
 learning, teaching aids and hands-on learning.</p>
-<p><strong>Other skills (20).</strong> General knowledge, environmental
-science, mathematical aptitude and logical reasoning. Budget for four
-five-question areas in practice, and use the official distribution if it
-changes. <a href="https://www.careerpower.in/blog/wp-content/uploads/2023/08/30114815/Bihar-STET-Paper-2-Computer-Science-Syllabus.pdf">Detailed
-baseline PDF</a></p>
+<p><strong>Other skills (20).</strong> Practise five questions each on
+general knowledge, environmental science, mathematical aptitude and
+logical reasoning.</p>
 <h2 id="bpsc-tre-classes-1112-computer-science">BPSC TRE Classes 11–12
 Computer Science</h2>
+<p><strong>Latest verified statewide rules.</strong> <a href="Syllabi/TRE4-Advt-15-2026-BPSC.pdf#page=14">TRE 4, advertisement
+15/2026, printed pp. 14–16</a> gives the scope and pattern. I could not
+verify a statewide TRE 4 chapter list for Computer Science or a TRE 5
+syllabus. Use this pattern for practice until BPSC publishes the rules
+for the next round.</p>
 <table>
 <thead>
 <tr class="header">
@@ -547,20 +565,71 @@ updated operational details. The September corrigendum does not replace
 the syllabus/marking section. <a href="https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-152026-TRE-4.0_BPSC-20260922-dbsf04.pdf">TRE
 4 advertisement, printed pp. 14–16</a> · <a href="https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf">29
 September corrigendum</a></p>
-<p><strong>Scope crosswalk.</strong></p>
+<h3 id="what-to-study-for-tre">What to study for TRE</h3>
+<p>The <a href="https://biharboardonline.com/files/Class_XI%20-XII_Syllabus_2023-25_and_2024-26.pdf#page=135">Bihar
+curriculum published by BSEB</a> was developed by SCERT and approved by
+Bihar’s Education Department. The cover identifies the 2023–25 and
+2024–26 sessions. Computer Science occupies printed pp. 131–137 (PDF pp.
+135–141). The <a href="Resources/Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf">nine-page
+extract</a> includes the cover, contents and all seven CS pages. School
+exam marks and practical requirements apply to students. BPSC sets the
+80-question recruitment section.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Study block</th>
+<th>Source and exact coverage</th>
+<th>Timetable</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bihar Class XI</td>
+<td><a href="Resources/Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf#page=3">Extract
+pp. 3–6</a> · Computer fundamentals, problem solving, introductory C++
+and computer organization. Trace expressions, loops, functions, strings
+and arrays.</td>
+<td>Days 2, 6, 8 and 44</td>
+</tr>
+<tr class="even">
+<td>Bihar Class XII</td>
+<td><a href="Resources/Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf#page=6">Extract
+pp. 6–9</a> · C++ classes, constructors, destructors, inheritance,
+pointers and files. Add data structures, stacks, queues, databases and
+SQL, Boolean algebra and K-maps, communication and networks.</td>
+<td>Days 29–30 and 45, plus the shared core in Weeks 1–4</td>
+</tr>
+<tr class="odd">
+<td>NCERT XI–XII</td>
+<td><a href="#school-level-computer-science">Chapter
+guide</a> · Review number systems, emerging trends, Python control flow
+and collections, files, stacks, SQL, Python–SQL and networks.</td>
+<td>Days 2, 6, 8, 39, 44–45</td>
+</tr>
+<tr class="even">
+<td>School practice</td>
+<td><a href="Resources/Bihar-school-CS/BSEB-Intermediate-2027-Computer-Science-Model-Paper.pdf#page=14">BSEB
+2027 Intermediate model paper</a> · Q39–44 C++, Q45–46 stacks, Q47–50
+SQL and tables, Q51–52 Boolean values. This is a school exercise,
+separate from a timed recruitment mock. <a href="https://biharboardonline.com/modelpaperinter.html">Board
+index</a></td>
+<td>Days 30 and 45</td>
+</tr>
+</tbody>
+</table>
 <ol type="1">
-<li>Start with the Class XI–XII school layer. XI covers systems/data
-representation, Python basics and structures, and society/law/ethics.
-XII adds Python functions, files and stack, networks and databases
-including SQL/Python integration. CBSE’s 2026–27 Computer Science (083)
-curriculum and NCERT texts are checklists for this layer. <a href="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf">CBSE
-2026–27 school reference</a></li>
-<li>Add degree-level material already on the STET list. Actual TRE 2 and
-TRE 3 papers justify data structures and algorithms, digital/COA, OS,
-relational DB and networks. TRE 3 also tested SE, formal languages and
-several applied units. This is the preparation scope supported by past
-booklets. <a href="https://bpsc.bihar.gov.in/question-booklets/">BPSC
-question booklet archive</a></li>
+<li><strong>Practise C++ and keep Python.</strong> TRE 2 Set A includes
+C++ and OOP in Q96–108. TRE 3 Set E includes OOP and Java in Q136–139.
+Work through those questions after sitting each mock. The school model
+paper confirms that BSEB still asks C++. Its questions cannot predict
+the TRE distribution. <a href="#what-the-official-tre-papers-actually-tested">Past-paper
+audit</a></li>
+<li><strong>Study beyond school examples.</strong> Official booklets
+also test degree-level data structures, algorithms, logic, computer
+organization, operating systems, databases and networks. TRE 3 reached
+software engineering, formal languages and applied topics. Use the
+shared STET units for these areas. <a href="https://bpsc.bihar.gov.in/question-booklets/">BPSC
+booklets</a></li>
 <li>Cover the four other STET skills and the five TRE GS domains in
 parallel. Treat Bihar geography, Champaran and Bihar current affairs as
 worthwhile examples within the official domains. Keep prep for the
@@ -574,16 +643,16 @@ advertisement, printed pp. 5, 10 and 14–16</a></li>
 </ol>
 <h2 id="what-was-checked-for-a-newer-version">What was checked for a
 newer version</h2>
-<p>BSEB public registration and board channels, the numbered 2026 PR
-183, publisher syllabus copies and 2026 response sheet mirrors were
-checked for STET. BPSC’s live notices, archive, syllabus list, question
-booklets and exam calendar were checked for TRE. BPSC’s Simultala
-residential teacher syllabus and its TRE 2 Classes 1–5 syllabus apply to
-separate posts. At the verification date, I found no newer CS chapter
-list that could substantiate a claim of exact current chapters for
-either exam. <a href="https://stetregistration.cbrt.co.in/">STET
-registration portal</a> · <a href="https://secondary.biharboardonline.com/">BSEB secondary portal</a>
-· <a href="https://bpsc.bihar.gov.in/archives/">BPSC archive</a> · <a href="https://bpsc.bihar.gov.in/syllabus/">BPSC syllabus index</a></p>
+<p>I checked the <a href="https://stetregistration.cbrt.co.in/">STET
+registration portal</a>, archived Paper II links, <a href="https://biharboardonline.com/">BSEB</a> and <a href="https://scert.bihar.gov.in/">SCERT Bihar</a>. The current portal’s
+practice test displayed “Access Unavailable”. Use the saved papers for
+timed practice.</p>
+<p>I checked BPSC’s <a href="https://bpsc.bihar.gov.in/syllabus/">English</a> and <a href="https://bpsc.bihar.gov.in/hi/syllabus-2/">Hindi</a> syllabus
+selectors, <a href="https://bpsc.bihar.gov.in/archived-news/">archived
+notices</a>, advertisements and corrigenda. The secondary teacher entry
+in both selectors is for Simultala Awasiya Vidyalaya, Jamui. The
+separate TRE 2 revision for Classes 1–5 also covers a different post.
+Neither supplies a statewide Classes 11–12 CS list.</p>
 <h1 id="mock-test-playbook">Mock test playbook</h1>
 <h2 id="tre--official-bpsc-booklets-and-final-keys">TRE · official BPSC
 booklets and final keys</h2>
@@ -672,8 +741,11 @@ keyed answers with green checks. Use these for topic drills, practice
 with a partner covering keys, or a further CBT simulation via the online
 option below.</li>
 </ol>
-<p><strong>Scoring.</strong> Sit for 150 minutes. Record CS out of 100,
-Art of Teaching out of 30 and other skills out of 20. Use the mirrored
+<p><strong>Scoring.</strong> Sit for 150 minutes. Record CS out of 100
+and teaching and other skills out of 50 under the <a href="Syllabi/STET-2026-Portal-Advertisement.pdf#page=6">2026 rule</a>.
+The tracker uses the <a href="Syllabi/STET-2023-Paper-II-CS-226.pdf">2023 syllabus</a> to split
+those 50 into 30 for teaching and 20 for other skills. Treat the total
+as a raw practice score. BSEB applies normalization. Use the mirrored
 key for practice and note doubtful items in the log. The 2026 clean
 copies are edited only for practice and the downloadable response sheets
 remain alongside them. BSEB may update a provisional answer after
@@ -681,10 +753,12 @@ objections, so a mirrored response-sheet key is evidence of what it
 displayed, with final official grading governed by BSEB. <a href="https://www.adda247.com/teaching-jobs-exam/bihar-stet-question-paper-2026/">2026
 paper source</a> · <a href="https://www.careerpower.in/blog/bihar-stet-previous-year-question-papers">2025
 paper source</a></p>
-<p><strong>Online CBT supplement.</strong> EduJha has an exact STET
-Paper II CS category with a free first 150-question test. It is useful
-for on-screen pacing once you have used the papers. The interactive test
-is online. <a href="https://www.edujha.com/mock-tests/category/bihar-stet/paper-2/computer-science">EduJha
+<p><strong>Online CBT supplement.</strong> The <a href="https://stetregistration.cbrt.co.in/">STET portal</a> practice
+link displayed “Access Unavailable” on 20 December 2026. Keep the
+offline papers as your first choice. EduJha has an exact STET Paper II
+CS category with a free first 150-question test. It is useful for
+on-screen pacing once you have used the papers. The interactive test is
+online. <a href="https://www.edujha.com/mock-tests/category/bihar-stet/paper-2/computer-science">EduJha
 CS mocks</a></p>
 <h2 id="review-every-full-mock">Review every full mock</h2>
 <p>Spend up to 70 minutes on review, starting with questions you
@@ -708,21 +782,15 @@ test it with questions. The detailed syllabus remains the checklist for
 narrow items such as legacy standards and named models.</p>
 <h2 id="offline-and-access-notes">Offline and access notes</h2>
 <ul>
-<li><strong>NCERT Class XI:</strong> The official DIKSHA collection
-provides matching textbook PDFs for chapters 5–11. The PDFs attached to
-the collection’s first four chapter folders point to other NCERT
-content. This pack includes verified, separately labelled companion
-material for systems, encoding/number systems, emerging trends and
-problem solving. The exact Class XI textbook chapters 1–4 remain
-available for you to try from NCERT’s textbook site. <a href="https://ncert.nic.in/textbook.php?kecs1=0-11">NCERT textbook
-selector</a> · <a href="https://diksha.gov.in/play/collection/do_313004530830401536139">DIKSHA
-Class XI collection</a></li>
-<li><strong>NCERT Class XII:</strong> All 13 PDFs in the NCERT DIKSHA
-collection are included. The 2026–27 CBSE 083 document is the
-school-scope checklist. Study files, stacks, networks and databases/SQL
-first. <a href="https://diksha.gov.in/play/collection/do_31337746489341542413035">DIKSHA
-Class XII collection</a> · <a href="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf">CBSE
-official curriculum</a></li>
+<li><strong>NCERT Class XI.</strong> All 11 chapters are available
+offline. Chapters 1–4 are the 2024–25 textbook PDFs from archived NCERT
+links, verified by title. Chapters 5–11 come from <a href="https://diksha.gov.in/play/collection/do_313004530830401536139">DIKSHA</a>.
+The companion folder is optional. Use the numbered textbook files
+first.</li>
+<li><strong>NCERT Class XII.</strong> All 13 chapters from <a href="https://diksha.gov.in/play/collection/do_31337746489341542413035">DIKSHA</a>
+are included. Use <a href="Resources/CBSE-CS-083-Class-XI-XII-2026-27.pdf">CBSE 083,
+2026–27</a> for supplementary Python practice. BPSC’s own advertisement
+controls recruitment scope.</li>
 <li><strong>Videos and web lessons:</strong> NPTEL and browser-based
 lessons have provider links. The MIT OCW theory of computation bundle
 contains the downloadable course site. Extract the ZIP and open its
@@ -827,19 +895,33 @@ page</a></li>
 <h2 id="school-level-computer-science">School-level Computer
 Science</h2>
 <ul>
-<li><strong>Class XI school layer · NCERT DIKSHA · Computer Science
-Textbook for Class XI.</strong> Computer systems, encodings, emerging
-tech, problem solving, Python, data structures and societal impact.
-Follow the CBSE 083 curriculum checklist for current school scope.
-<strong>Access.</strong> NCERT-Class-XI/ and
-CBSE-CS-083-Class-XI-XII-2026-27.pdf, see the chapter access note. <a href="https://diksha.gov.in/play/collection/do_313004530830401536139">Publisher
-page</a></li>
-<li><strong>Class XII school layer · NCERT DIKSHA · Computer
-Science.</strong> Use exceptions, files, stack, database concepts/SQL,
-networking, data communication and security. Use CBSE 083 to identify
-Python–SQL integration tasks. <strong>Access.</strong> NCERT-Class-XII/
-contains chapters 1–13. <a href="https://diksha.gov.in/play/collection/do_31337746489341542413035">Publisher
-page</a></li>
+<li><strong>Bihar XI–XII topics.</strong> Use the <a href="Resources/Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf">SCERT
+Bihar curriculum extract</a> for the state school topics. Check XI on
+extract pp. 3–6, XII on pp. 6–9. These correspond to printed pages
+131–137. Use LearnCpp from unit 9 above to trace arrays and strings,
+pointers, object lifetime, inheritance and file operations.</li>
+<li><strong>Bihar school drills.</strong> Open the <a href="Resources/Bihar-school-CS/BSEB-Intermediate-2027-Computer-Science-Model-Paper.pdf#page=14">2027
+BSEB Intermediate model paper, pp. 14–18</a>. On Day 30 attempt Q39–44
+on C++. Watch the wording in Q42 and Q44. In valid C++, <code>try</code>
+starts the protected block, <code>catch</code> handles a thrown
+exception and <code>const</code> is lowercase. On Day 45 do Q45–52 on
+stack operations, SQL, records and Boolean values. Then trace a stack by
+hand and write a filtered SQL query. Reserve official BPSC booklets for
+full mocks.</li>
+<li><strong>Class XI foundations.</strong> Day 2 · <a href="Resources/NCERT-Class-XI/02-Encoding-Schemes-and-Number-System.pdf">Ch.
+2, Encoding Schemes and Number System</a>. Day 6 · <a href="Resources/NCERT-Class-XI/01-Computer-System.pdf">Ch. 1, Computer
+System</a>. Day 8 · <a href="Resources/NCERT-Class-XI/04-Introduction-to-Problem-Solving.pdf">Ch.
+4, Introduction to Problem Solving</a>. Day 39 · <a href="Resources/NCERT-Class-XI/03-Emerging-Trends.pdf">Ch. 3, Emerging
+Trends</a>.</li>
+<li><strong>Class XI Python and ethics.</strong> Day 44 · NCERT XI
+chapters 5–10 on expressions, control flow, functions and collections,
+then <a href="Resources/NCERT-Class-XI/11-Societal-Impact.pdf">chapter
+11</a> for societal impact. Predict output before running code.</li>
+<li><strong>Class XII practice.</strong> Day 45 · NCERT XII chapters 1–4
+on exceptions, files, stacks and queues, 8–9 on <a href="Resources/NCERT-Class-XII/08-Database-Concepts.pdf">databases</a>
+and <a href="Resources/NCERT-Class-XII/09-Structured-Query-Language-SQL.pdf">SQL</a>,
+and 10–12 on networks, data communication and security. Use the review
+time for gaps found in the earlier core units.</li>
 </ul>
 <h2 id="overlapping-tre-and-stet-skills">Overlapping TRE and STET
 skills</h2>
