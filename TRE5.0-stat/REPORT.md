@@ -1,59 +1,62 @@
-# Bihar higher-secondary Computer Science teacher recruitment
+# Bihar Computer Science teacher recruitment
 
-Records checked through 4 December 2026, India Standard Time. The collection is in the writable cloud folder `/workspace/bihar_cs_history`.
+**Checked 21 December 2026 IST.** The target is statewide BPSC Classes XI–XII Computer Science. I found no TRE 5 notification, confirmed vacancy figure or application count. [BPSC notices](https://bpsc.bihar.gov.in/) · [Exam calendar](https://bpsc.bihar.gov.in/exam-calendar/)
 
-BPSC records confirm that some Computer Science posts in TRE 1 went back into TRE 2. For TRE 2 and TRE 3, the vacancy and result records also show gaps at the recommendation stage. A statewide count of teachers who actually joined is **NOT DETERMINABLE** for each completed round. The verdicts below refer to the documented recommendation stage where a vacancy and result comparison is available.
+## How many people competed?
 
-## Recruitment by round
+The only subject-specific attendance figure I could substantiate is **about 17,000 for TRE 1**, reported by Hindustan. No exact XI–XII CS application or attendance total was verified for any round. The scope changes in every row.
 
-| Round and confirmed advertisement | Advertised Computer Science posts | Qualified written exam | Selected or recommended | Left vacant | What happened next | Joining evidence | Verdict |
-|---|---:|---|---|---|---|---|---|
-| **TRE 1.0**, 26/2023, 30 May 2023 | **8,395** | NOT DETERMINABLE | **7,438** in the October result. **19** provisional supplementary successes in December. A January post-objection list also includes Computer Science. Unique final count NOT DETERMINABLE. | **947** officially listed for re-advertisement in November. The October result alone gives a calculated gap of **957**. Final vacancy count NOT DETERMINABLE. | **947** re-advertised in TRE 2. BPSC also published a supplementary result for posts reopened when people selected for multiple posts joined one of them. | BPSC published district allotments. Statewide Computer Science joining total NOT DETERMINABLE. | **PARTLY FILLED** at recommendation stage |
-| **TRE 2.0**, 27/2023, 4 November 2023 | **172** originally in Education. **1,142** in December’s revised Education table plus **45** in the SC/ST Welfare addition. **1,187** combined, calculated. | NOT DETERMINABLE | **1,019** declared successful across Education and SC/ST Welfare on 26 December. Subject-level final appointment count NOT DETERMINABLE. | **168** calculated at the published-result stage. Category breakdown, reasons and final vacancies NOT DETERMINABLE. | District allotment published. SC/ST Welfare scheduled counselling for Computer on 28 December. Subject-specific onward carryover or lapse NOT DETERMINABLE. | **1,019** allotment entries counted. Actual joined total NOT DETERMINABLE. | **PARTLY FILLED** at recommendation stage |
-| **TRE 3.0**, 22/2024, 7 February 2024 | **909** in the initial Education roster, revised to **931**, plus **12** SC/ST Welfare posts in the February schedule. | NOT DETERMINABLE | **906** Education provisional successes on 26 December 2024. A separate 27 December document declares **12** provisional successes in its SC/ST Welfare operative paragraph. Final appointments NOT DETERMINABLE. | **25** calculated for Education at the published-result stage. The Welfare paragraph gives **0** on a like-for-like comparison, subject to the header conflict below. Final vacancies NOT DETERMINABLE. | BPSC assigned Education districts in January. Later Welfare counselling and placement-letter follow-up was published. A link from the 25 Education posts to a later advertisement was not established. | **906** Education allotment entries counted. Actual joined total NOT DETERMINABLE. | **PARTLY FILLED** at recommendation stage |
-| **Simultala Residential School, Jamui**, 29/2024, 13 March 2024 | **21** higher-secondary posts across subjects. Computer Science allocation NOT DETERMINABLE. | Subject count NOT DETERMINABLE | Preliminary result published. Computer Science final count NOT DETERMINABLE. | NOT DETERMINABLE | June 2026 mains postponed. November calendar still lists mains as TBD. | NOT DETERMINABLE | **NOT DETERMINABLE** |
-| **TRE 4.0**, 15/2026, 22 September 2026 | **407** advertised in Computer Science. September 29 adds other subjects. | NOT DETERMINABLE | NOT DETERMINABLE | NOT DETERMINABLE | Applications closed **3 November 2026**. BPSC’s current calendar leaves the exam date blank. No later date or reopening notice was found through 4 December. | NOT DETERMINABLE | **NOT DETERMINABLE** |
-| **Other earlier or later BPSC/BSSC round** | NOT DETERMINABLE | NOT DETERMINABLE | NOT DETERMINABLE | NOT DETERMINABLE | Searches did not establish another matching Class 11–12 Computer Science recruitment round. | NOT DETERMINABLE | **NOT DETERMINABLE** |
+| Round | Scope of report | Forms or applications | Appeared | Source |
+|---|---|---:|---:|---|
+| TRE 1 | XI–XII Computer Science | Unknown | About 17,000 | [Hindustan, 3 Sep 2023](https://www.livehindustan.com/career/story-bpsc-tre-seats-will-not-be-filled-in-secondary-and-higher-secondary-highest-competition-in-social-science-8660544.html) |
+| TRE 2 | XI–XII, all subjects on 15 Dec | 1,09,154 | 90% reported | [Hindustan, 16 Dec 2023](https://www.livehindustan.com/career/story-bpsc-tre-2-two-arrested-on-the-last-day-of-teacher-recruitment-exam-know-how-many-left-the-exam-9074222.html) |
+| TRE 3 | All levels and subjects | About 5,96,000 | 4,69,397 | [Hindustan, 25 Jul 2024, reporting the BPSC briefing](https://www.livehindustan.com/career/story-bpsc-tre-3-0-result-possible-in-first-week-of-august-bpsc-will-prevent-fraud-by-creating-unique-id-of-candidates-10541723.html) |
+| TRE 4 | All posts and subjects | 10,00,550 | Unknown | [Dainik Jagran, 4 Nov 2026](https://www.jagran.com/bihar/patna-city-bpsc-tre-4-breaks-aedo-record-over-10-lakh-applications-for-teacher-recruitment-40426853.html) |
 
-## Evidence and discrepancies
+These press reports count different populations. Application totals may include more than one form per person. Dividing TRE 4’s statewide total by 407 CS posts would give a misleading competition ratio. STET qualifiers also have a different denominator.
 
-- **TRE 1.** The official advertisement prints 26/2023 and is signed 30 May. The December Computer Science result supplied in the brief is TRE 1 supplementary, under the same number. The **947** carried forward consists of **250 UR, 625 SC and 72 ST**. That published November total differs from the **957** obtained from the October advertisement and result alone. The documents checked do not reconcile the difference of **10**, so both figures are retained with their scope. The court reporting gives a rounded estimate of about **7,600** and records a challenge, without supplying a matching final count or disposition. The appellate judgment on primary teachers documents the broader carryover process. The Computer Science table establishes the subject-specific numbers. [Advertisement p. 3](bpsc/tre1-advertisement.pdf), [October result p. 1](extracted_text/tre1-main-result.txt), [Carryover table p. 2](bpsc/tre1-vacancies-carried-into-tre2.pdf), [December result p. 1](extracted_text/tre1-supplement-dec.txt), [January result p. 2](extracted_text/tre1-supplement-jan.txt), [Times of India court coverage](assembly_rti_news/tre1-computer-litigation.txt), [Primary-teacher appeal](assembly_rti_news/tre1-primary-carryover-judgment.txt)
-- **TRE 2.** The combined estimate uses December’s Education revision and the identified SC/ST Welfare table. The two department streams are named together in the result. The result table lists merit and gender, with no verified category of selection for each entry. The calculation **1,142 + 45 − 1,019 = 168** applies to the published list. No subject-specific vacancy ledger or carrying-forward order for those posts was located. [Original advertisement p. 4](bpsc/tre2-advertisement.pdf), [Revised Education table p. 1](bpsc/tre2-revised-vacancies.pdf), [Welfare addition p. 2](bpsc/tre2-expanded-advertisement.pdf), [Result pp. 1 and 37](extracted_text/tre2-result.txt), [District allotment](extracted_text/tre2-allotment.txt), [Welfare counselling p. 1](education_dept/tre2-welfare-counselling.txt)
-- **TRE 3.** The 27 December PDF has a department conflict. Its heading names Education and its operative paragraph names SC/ST Welfare. The **12** are reported as Welfare in this analysis because the operative paragraph says so and the Welfare requisition also shows **12**. The heading conflict remains in the manifest. Education’s separate December result and January allotment each establish **906**. The BPSC 5 March results and district allotments link Botany, Chemistry, English, Mathematics, Physics and Zoology. The December and January Computer Science records resolve the impression that the subject was still pending in March. [Initial Education roster p. 21](bpsc/tre3-original-higher-secondary-roster.pdf), [Revised Education table p. 4](bpsc/tre3-revised-higher-secondary-vacancies.pdf), [Welfare schedule p. 6](bpsc/tre3-original-vacancies.pdf), [Education result pp. 1 and 34](extracted_text/tre3-original-result.txt), [December 27 document pp. 1 and 3](extracted_text/tre3-revised-result.txt), [January district allotment](extracted_text/tre3-allotment.txt), [March listing evidence](extracted_text/tre3-march-index.txt)
-- **TRE 3 administrative changes.** BPSC cancelled the 15 March 2024 sitting after a reported paper leak. Its Computer Science result identifies the re-examination date as 22 July 2024. The December vacancy revision cites litigation over the roster and states that the resulting appointment process is subject to the court decision. The May 2026 court-compliance result was located, but a Computer Science change could not be established from it. [Cancellation notice](bpsc/tre3-march-cancellation.pdf), [December revision p. 1](bpsc/tre3-revised-higher-secondary-vacancies.pdf), [May 2026 result record](extracted_text/tre3-later-court-result.txt), [Welfare follow-up](education_dept/tre3-welfare-counselling.txt)
-- **Simultala.** BPSC’s original and revised tables both show the pooled **21** higher-secondary posts. A secondary recruitment listing includes Computer Science in the eligible subject list. I could not verify a Computer Science-specific allotment within the pooled table. [Original advertisement p. 2](bpsc/simultala-advertisement.pdf), [Revised table p. 2](bpsc/simultala-revised-vacancies.pdf), [Mains postponement](bpsc/simultala-mains-postponement.pdf), [Current calendar](bpsc/bpsc-november-2026-calendar.pdf), [Secondary subject list](https://sarkariresult.study/bihar-bpsc-simultala-residential-school-teacher-result/)
-- **TRE 4.** The **407** are printed on p. 4 of the September advertisement. The September 29 additions table does not contain Computer Science. A category split and the explicitly printed backlog and horizontal reservations are in DATA.csv. [Advertisement p. 4](bpsc/tre4-advertisement-15-2026.pdf), [Corrigendum p. 2](bpsc/tre4-corrigendum-2026-09-29.pdf), [Extension p. 1](bpsc/tre4-application-extension-2026-10-26.pdf), [BPSC calendar](https://bpsc.bihar.gov.in/exam-calendar/)
+## What BPSC published for XI–XII Computer Science
 
-## Bihar STET Paper II Computer Science (226)
+| Round | Posts | Result entries | Gap at that stage | UR cutoff |
+|---|---:|---:|---:|---:|
+| [TRE 1 · 26/2023](bpsc/tre1-advertisement.pdf#page=3) | 8,395 | 7,438 in October, 19 in December, 2 in January | 957 in October, 947 actually carried forward | [63, revised](bpsc/tre1-revised-cutoffs.pdf#page=5) |
+| [TRE 2 · 27/2023](bpsc/tre2-revised-vacancies.pdf) | 1,142 Education + 45 Welfare | 1,019 combined | 168 | [91](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-12-26-17.pdf#page=37) |
+| [TRE 3 · 22/2024](bpsc/tre3-revised-higher-secondary-vacancies.pdf#page=4) | 931 Education + 12 Welfare | 906 Education + 12 Welfare | 25 Education, 0 Welfare | [72 Education](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2024/NB-2024-12-26-59.pdf#page=34) · [71 Welfare](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2024/NB-2024-12-27-01.pdf#page=3) |
+| [TRE 4 · 15/2026](bpsc/tre4-advertisement-15-2026.pdf#page=4) | 385 current + 22 backlog = **407** | Pending | Unknown | Unknown |
 
-| Exam year | Appeared | Qualified | Evidence |
+Use historical cutoffs to understand the range of past outcomes. The [TRE 4 penalty and skip rules](../TRE5.0-Study-Pack/Past-Papers/Mock-playbook.md) change the scoring comparison.
+
+**Appointments.** In [Bihar Assembly proceedings, 24 Feb 2026, p. 11, written answer 78](https://vidhansabha.bihar.gov.in/pdf/proceeding/18th%20Assembly/18th_2nd/24.02.2026.pdf#page=11), the minister reported **8,593 computer teachers appointed across TRE 1–3** and 407 requisitioned for TRE 4. The [question](https://vidhansabha.bihar.gov.in/pdf/Question/short_notice_q/18th/2nd/24.02.2026.pdf#page=3) concerned provision in grades 6–10. The reply gives no class, round or department split. It cannot establish how many XI–XII teachers joined or stayed. BPSC’s [annual tables](https://bpsc.bihar.gov.in/statistical-information/) report recommendations at broader levels.
+
+### What the result lists establish
+
+- **TRE 1.** The [October](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-10-22-03.pdf), [December](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-12-10-14.pdf) and [January](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2024/NB-2024-01-12-04.pdf#page=2) CS lists have **7,459 distinct roll numbers**. Each set matches its district allotment, including [both January rows](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2024/NB-2024-01-12-05.pdf#page=2). Later supplementary lists include replacements. Subtracting 7,459 from the original roster cannot establish final vacancies.
+- **TRE 2.** The revised Education count replaced the original 172. Adding the [45 Welfare posts](bpsc/tre2-expanded-advertisement.pdf#page=2) gives 1,187. The [combined result](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-12-26-17.pdf) matches all 1,019 [allotments](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-12-26-18.pdf), with 979 district entries and 40 labelled `WSCST`. The gap of 168 describes the published lists.
+- **TRE 3.** The [Education result](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2024/NB-2024-12-26-59.pdf) matches 906 [district allotments](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-01-10-52.pdf). The [27 Dec result](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2024/NB-2024-12-27-01.pdf) says Education in the heading. Its operative paragraph, the [archive listing](https://bpsc.bihar.gov.in/archived-news/) and the [Welfare schedule](bpsc/tre3-original-vacancies.pdf#page=6) support treating the 12 as Welfare. The two lists have **918 distinct roll numbers**. No verified later CS change emerged from the [court result record](extracted_text/tre3-later-court-result.txt).
+- **TRE 4.** The [29 September addition](bpsc/tre4-corrigendum-2026-09-29.pdf#page=2) added no CS posts. The [extension](bpsc/tre4-application-extension-2026-10-26.pdf) closed submissions on 3 November 2026. The [calendar, p. 3, row 33](bpsc/bpsc-november-2026-calendar.pdf#page=3) leaves the exam date blank.
+
+### Why the TRE 1 figures differ by ten
+
+The [original roster](bpsc/tre1-advertisement.pdf#page=3) minus the seven sections of the [October result](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-10-22-03.pdf) gives the third numeric column. The [November carryover table](bpsc/tre1-vacancies-carried-into-tre2.pdf#page=2) gives the last column. The documents do not explain the category changes.
+
+| Category | Advertised | October list | Difference | Carried into TRE 2 |
+|---|---:|---:|---:|---:|
+| UR | 3,369 | 3,119 | 250 | 250 |
+| EWS, EBC and BC combined | 3,340 | 3,340 | 0 | 0 |
+| SC | 1,336 | 873 | 463 | 625 |
+| ST | 97 | 44 | 53 | 72 |
+| BC women | 253 | 62 | 191 | 0 |
+| **Total** | **8,395** | **7,438** | **957** | **947** |
+
+## STET Paper II Computer Science (226)
+
+These are eligibility results from secondary sources. No complete BSEB subject table was verified.
+
+| Year | Appeared | Qualified | Evidence and limits |
 |---|---:|---:|---|
-| **2023** | **19,817** | **10,180** | Two secondary reports agree. [Hindustan](bseb_stet/stet-2023-hindustan.txt), [Careers360](bseb_stet/stet-2023-careers360.txt) |
-| **2024** | **24,832** | **13,850** | Secondary source prints **56.80%**. Its counts imply **55.77%**. Both are preserved. [Careers360](bseb_stet/stet-2024-careers360.txt) |
-| **2025** | NOT DETERMINABLE | **30,347**, secondary and unconfirmed | Two education sites publish the same total. The underlying BSEB subject table was not verified. [Adda247](bseb_stet/stet-2025-adda247.txt), [TechStudyBihar](bseb_stet/stet-2025-techstudy.txt) |
-| **2026** | NOT DETERMINABLE | NOT DETERMINABLE | No public Computer Science statistics or 2026 result located through 4 December. [STET registration page](https://stetregistration.cbrt.co.in/), [STET results landing page](https://bsebstet.org/) |
+| 2023 | 19,817 | 10,180 | [Hindustan](bseb_stet/stet-2023-hindustan.txt) and [Careers360](bseb_stet/stet-2023-careers360.txt) agree. |
+| 2024 | 24,832 | 13,850 | [Careers360](bseb_stet/stet-2024-careers360.txt) prints 56.80%. The counts give **55.77%**. The discrepancy remains unresolved. |
+| 2025 | Unknown | 30,347 reported | The [category image](https://www.adda247.com/jobs/wp-content/uploads/sites/13/2026/02/11180912/WhatsApp-Image-2026-02-11-at-5.35.04-PM.jpeg) sums to 30,347. The image alone lacks year and board attribution. [TechStudyBihar](bseb_stet/stet-2025-techstudy.txt) gives the same total. |
+| 2026 | Unknown | Unknown | The [registration page](https://stetregistration.cbrt.co.in/) and [older result page](https://bsebstet.org/) supplied no verified 2026 CS totals. |
 
-STET counts concern eligibility. The TRE applicant, attendance and written-qualification counts for the subject are **NOT DETERMINABLE** from the official recruitment records checked. An unconfirmed rounded attendance figure for TRE 1 is retained in DATA.csv with its source tier. The CSV includes the published TRE cutoff marks and category-level tie-break thresholds. Where the source prints N/A, the CSV retains it. Women, PwD, freedom-fighter descendants and transgender reservation columns are recorded as printed or marked horizontal. A missing published category has no inferred zero.
-
-## Records the search did not establish
-
-- No official subject-wide joining, appointment-letter, cancellation or vacancy disposition ledger was found. I checked BPSC, the Education and Welfare Department listings, district-allotment records and indexed Bihar Assembly/Council and RTI material. The allotment counts establish publication at that stage. [Education Department](https://betastate.bihar.gov.in/educationbihar/), [Bihar Legislative Council](https://vidhanparishad.bihar.gov.in/)
-- Category-wise success and final vacancies remain **NOT DETERMINABLE**. The verified category totals are for advertised posts or cutoff tables, except the explicit TRE 1 carryover categories. The TRE 3 roster and TRE 4 advertisement show backlog quantities where stated. [BPSC archive](https://bpsc.bihar.gov.in/archived-news/)
-- Searches of BSSC and government archives did not establish an earlier or later Class 11–12 Computer Science recruitment with subject numbers. The Simultala row records the separate BPSC lead. [BSSC](https://bssc.bihar.gov.in/)
-
-## Access and archive contents
-
-- The supplied legacy December links were unavailable through the search service. BPSC’s current archive supplied the corresponding documents. The supplied March PDF lead returned HTTP 404. The live BPSC March entry provided its subject list. One first request for the December 2024 Education result returned HTTP 503. The same official archive URL later returned a readable PDF. The Welfare counselling PDF was visible, but the browser transfer yielded no completed file path. Its official URL and aggregate evidence are retained. I found no confirmed sandbox-wide domain block.
-- Candidate-list and allotment originals that contain names or roll numbers were handled in memory or read from public pages. Their URLs and aggregate extracts are in the manifest. The ZIP or folder contains no candidate list. Category-level tie-break dates are recorded as published thresholds without linking them to an individual.
-- [DATA.csv](DATA.csv) records page locators, source tiers and formulas. [MANIFEST.csv](MANIFEST.csv) records original source URLs, local paths and hashes where available. [URL-bar screenshots](screenshots/) identify the official archive and download pages. The original downloaded PDFs are retained byte-for-byte.
-
-## URL-bar screenshots
-
-- [BPSC-TRE4-notices](screenshots/BPSC-TRE4-notices.jpg)
-- [bpsc-archive-22-2024](screenshots/bpsc-archive-22-2024.jpg)
-- [bpsc-archive-26-2023](screenshots/bpsc-archive-26-2023.jpg)
-- [bpsc-archive-27-2023](screenshots/bpsc-archive-27-2023.jpg)
-- [bpsc-archive-simultala](screenshots/bpsc-archive-simultala.jpg)
-- [bpsc-calendar-visible](screenshots/bpsc-calendar-visible.jpg)
-- [bpsc-home-simultala](screenshots/bpsc-home-simultala.jpg)
-- [tre2-welfare-counselling-url](screenshots/tre2-welfare-counselling-url.jpg)
+[DATA.csv](DATA.csv) contains the CS measures, historical category cutoffs and tie-break values. Filter by round, stream, metric and source before comparing rows. Combined totals overlap their components, and some reports describe the same sitting. [MANIFEST.csv](MANIFEST.csv) records sources and access details. Only aggregate evidence is retained from candidate lists. The separate Simultala recruitment and the cancelled TRE 3 March sitting are excluded from the statewide comparison.

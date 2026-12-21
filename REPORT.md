@@ -4,7 +4,7 @@ The original collection was checked on 3–4 December 2026, India Standard Time.
 
 ## Recheck on 21 December 2026 IST
 
-The [planning guide](TRE5.0-Study-Pack/START-HERE.md) now covers 1 January 2027 to 20 May 2027. The [November calendar](TRE5.0-Study-Pack/Syllabi/TRE4-Calendar-2026-11-20.pdf#page=3) leaves the TRE 4 exam date blank. [STET PR 267](TRE5.0-Study-Pack/Syllabi/STET-2026-PR267-Reschedule.pdf) is a rescheduling notice. No new official subject list or TRE 5 dates were verified. Historical document statuses below describe the original collection.
+The [planning guide](TRE5.0-Study-Pack/START-HERE.md) now covers 1 January 2027 to 20 May 2027. The [November calendar](TRE5.0-Study-Pack/Syllabi/TRE4-Calendar-2026-11-20.pdf#page=3) leaves the TRE 4 exam date blank. [STET PR 267](TRE5.0-Study-Pack/Syllabi/STET-2026-PR267-Reschedule.pdf) is a rescheduling notice. No new official subject list or TRE 5 dates were verified. The [recruitment report](TRE5.0-stat/REPORT.md) reconciles result lists, applications and the Assembly’s appointments figure. Historical statuses below describe the original collection.
 
 ## Syllabus check on 20 December 2026
 
@@ -55,7 +55,7 @@ See the [integrated syllabus guide](TRE5.0-Study-Pack/Syllabi/Syllabus-and-scope
 ## Sources checked for missing documents
 
 - **STET notification, syllabus and results.** I checked the registration portal, both `bsebstet` domains, the BSEB secondary site, and indexed searches for the notification, schedule and syllabus. The public registration page offered an admit-card login and the P.R. 267/2026 PDF. The search service observed `bsebstet.com` redirect to `bsebstet.org`, whose public result link was marked 2025. I found no government-domain link or directly accessible verified @officialbseb post authenticating the non-government hosts under the brief’s rule. [Registration portal](https://stetregistration.cbrt.co.in/), [STET result landing page](https://bsebstet.org/), [BSEB secondary site](https://secondary.biharboardonline.com/)
-- **Teacher pay and service terms.** I checked the Education Department site, Gazette records and indexed order references. The 2023 rules and 2024 amendment were available, including the 2024 fitment matrix. I could not verify a TRE-specific order covering pay, HRA, medical allowance and NPS together. [Education Department](https://state.bihar.gov.in/educationbihar/CitizenHome.html), [Bihar Gazette notification search](https://egazette.bihar.gov.in/GazettePrinting/SearchNotification.aspx)
+- **Teacher pay and service terms.** I checked the Education Department site, Gazette records and indexed order references. The 2023 rules and 2024 amendment were available, including the 2024 fitment matrix. I could not verify a TRE-specific order covering pay, HRA, medical allowance and NPS together. [Education Department](https://betastate.bihar.gov.in/educationbihar/), [Bihar Gazette notification search](https://egazette.bihar.gov.in/GazettePrinting/SearchNotification.aspx)
 
 ## Access and file checks
 
