@@ -2,6 +2,10 @@
 
 The original collection was checked on 3–4 December 2026, India Standard Time. The table below retains the original source classifications. The later checks appear here and in the notes column of [MANIFEST.csv](MANIFEST.csv).
 
+## Recheck on 21 December 2026 IST
+
+The [planning guide](TRE5.0-Study-Pack/START-HERE.md) now covers 1 January 2027 to 20 May 2027. The [November calendar](TRE5.0-Study-Pack/Syllabi/TRE4-Calendar-2026-11-20.pdf#page=3) leaves the TRE 4 exam date blank. [STET PR 267](TRE5.0-Study-Pack/Syllabi/STET-2026-PR267-Reschedule.pdf) is a rescheduling notice. No new official subject list or TRE 5 dates were verified. Historical document statuses below describe the original collection.
+
 ## Syllabus check on 20 December 2026
 
 - The [2026 registration portal advertisement](https://stetregistration.cbrt.co.in/STET%202026%20Advt.pdf#page=6) and [its archived copy](https://web.archive.org/web/20260818052829id_/https://stetregistration.cbrt.co.in/STET%202026%20Advt.pdf) match the eleven-page mirror by SHA-256. The printed PR number is blank. This match does not authenticate the separate numbered one-page scan. The [application form](https://stetregistration.cbrt.co.in/STET%20Application%20Form%202026.pdf#page=2) confirms CS code 226.

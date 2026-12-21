@@ -1,12 +1,22 @@
 # Bihar STET & BPSC TRE · Computer Science study plan
 
-**Syllabi checked 20 December 2026.** This plan covers BSEB STET Paper II Computer Science (226) and BPSC TRE Computer Science for Classes 11–12. Start on your next available study day. The calendar assumes four study hours on six days a week and some prior exposure to undergraduate CS. The workbook includes a 70-day schedule, a topic checklist and mock/error trackers.
+**1 January 2027 – 20 May 2027 · 20 weeks · 120 minutes daily · 280 hours.** This plan covers STET Paper II Computer Science (226) and BPSC TRE Computer Science for Classes 11–12. The evidence was checked on **21 December 2026 IST**. BSEB and BPSC announce exam dates separately.
 
-## Start today
+**Before starting.** Check for applications on Day 1 and every Thursday. Use the latest notice to verify subject code, eligibility and STET certificate deadline. Check dates, unit lists, marks and skip rules. If a paper moves earlier, start its timed sections immediately and use the first Thursday to prioritize its new or weak topics. If STET is already cleared for the relevant round, put its daily 20 minutes into GS or CS corrections.
 
-1. Open **Study-Planner.xlsx** and go to **Timetable**. On Day 1, do 45 mixed CS questions, 20 TRE GS questions and 15 STET teaching/skills questions. Use the 2025 papers or older questions for the diagnostic. Save both 2026 STET practice copies and the TRE 3 and TRE 2 booklets for timed sittings.
-2. Log each miss as a knowledge gap, bad trace/calculation, misread, poor guess or time loss. Mark the skills you can already do closed-book. Start Day 2 with yesterday’s misses and digital logic.
-3. Keep the [syllabus checklist](Syllabi/Syllabus-and-scope.md) and [topic guide](Resources/One-source-per-topic.md) open beside the workbook. Work from the subtopics and use the linked source to fill gaps.
+[STET registration](https://stetregistration.cbrt.co.in/) · [BSEB](https://biharboardonline.com/) · [BPSC notices](https://bpsc.bihar.gov.in/) · [BPSC calendar](https://bpsc.bihar.gov.in/exam-calendar/)
+
+## Friday 1 January 2027
+
+| Elapsed minutes | What to do |
+|---|---|
+| 0–10 | Check notices and open [Study-Planner.xlsx](Study-Planner.xlsx). Use **Weeks** to jump to Week 1. |
+| 10–40 | Start the [Day 1 diagnostic](Past-Papers/Day-01-Diagnostic.md). Attempt Q1–20, Computer Science. Circle guesses. |
+| 40–55 | Attempt Q21–30, TRE General Studies. |
+| 55–70 | Attempt Q31–40, STET teaching and other skills. |
+| 70–120 | Open the [answer key](Past-Papers/Day-01-Key.md). Record /20, /10 and /10. Log three misses or uncertain guesses. Schedule retests on 2, 8 and 15 January. |
+
+Use the [syllabus checklist](Syllabi/Syllabus-and-scope.md) to identify gaps and the [topic guide](Resources/One-source-per-topic.md) to choose a source. Save the complete past papers for the dates in the [mock playbook](Past-Papers/Mock-playbook.md).
 
 ## Which syllabus to use
 
@@ -15,38 +25,50 @@
 | STET Paper II (226) | The [2026 notice, p. 6](Syllabi/STET-2026-Portal-Advertisement.pdf#page=6) sets the Bihar state university honours level and confirms 100 subject marks plus 50 for teaching and other skills. The [application form, p. 2](Syllabi/STET-2026-application-form-code-226-page-2.pdf#page=2) confirms code 226. | Use the [archived BSEB 2023 syllabus](Syllabi/STET-2023-Paper-II-CS-226.pdf) for the 15 units and the 30/20 practice split. It is the latest detailed list verified. Check your coverage against the two 2026 papers. |
 | TRE Classes 11–12 CS | [TRE 4 advertisement 15/2026, pp. 14–16](Syllabi/TRE4-Advt-15-2026-BPSC.pdf#page=14) specifies SCERT/NCERT with the standard set by the prescribed qualification. No separate statewide TRE 4 CS chapter list or TRE 5 syllabus was verified. | Use [Bihar XI–XII CS](Resources/Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf#page=3) for C++, data structures, SQL, Boolean logic and networks. Retain NCERT Python and the degree-level topics tested by BPSC. Protect GS time from Week 1. |
 
-**If you already started, keep your place.** Check NCERT XI chapters 2, 1, 4 and 3 on Days 2, 6, 8 and 39 respectively. On Days 29–30, trace C++ object lifetimes and inheritance. On Days 44–45, review both school syllabi. Use [BSEB’s 2027 school model paper](Resources/Bihar-school-CS/BSEB-Intermediate-2027-Computer-Science-Model-Paper.pdf#page=14) for Q39–44 on Day 30 and Q45–52 on Day 45. Keep these short drills separate from your TRE mock scores.
+The [20 November BPSC calendar, p. 3, row 33](Syllabi/TRE4-Calendar-2026-11-20.pdf#page=3) leaves the TRE 4 exam date blank. The school curriculum, the 2027 BSEB model paper and GATE questions provide practice. Follow the notice for the recruitment round you actually sit.
 
-STET is the eligibility gate for this route. TRE awards selection through competitive merit. BPSC’s 20 November 2026 calendar listed TRE 4 without an exam date. If you’re preparing for a later round, use the newest rules for practice and reset the timing, eligibility and marking plan when its notice appears. [BPSC calendar](https://bpsc.bihar.gov.in/exam-calendar/)
+## How to use two hours
 
-## A study day you can repeat
+[Print one week per page](Weekly-Timetable.pdf) or open the **Weeks** tab in the workbook. Weekly hour totals update when you mark a day Done.
 
-| Block | Time | Work |
-|---|---:|---|
-| Spaced recall | 15 min | Start with yesterday’s errors and cards due roughly 1, 3, 7, 14 or 30 days after learning. Answer before opening notes. |
-| Computer Science | 105 min | Spend up to 30 minutes on reading or worked examples, about 55 minutes tracing, calculating or drawing, and 20 minutes doing fresh MCQs and explaining the result. Shorten reading on a topic you already know. |
-| TRE GS and language | 50 min | On most days, practise one GS domain then correct it. One day a week, use this block for English plus your chosen Hindi, Urdu or Bangla. |
-| STET teaching and other skills | 40 min | Use scenarios and distinctions, such as formative versus summative assessment. Add short sets for GK, EVS, aptitude and reasoning. |
-| Timed mixed work and correction | 30 min | Complete a short timed set. Check immediately and write the rule behind each miss or lucky answer. |
+| Minutes | Regular day |
+|---|---|
+| 10 | Recall due errors without opening notes. Check yesterday’s work and the 7- and 14-day retests. |
+| 60 | Computer Science. On the first day use about 20 minutes for reading, 30 for worked problems and 10 for recall. On the paired day start closed-book, then correct and retry. |
+| 25 | TRE General Studies or qualifying language. Rotate the five GS domains. Shorten the question set if you need more correction time. |
+| 20 | STET teaching or other skills. Use classroom scenarios and focused aptitude, GK, EVS and reasoning drills. |
+| 5 | Record a correction, the next test date and the status in column L of **Timetable**. |
 
-Use the seventh day for rest, or up to 45 minutes of due recall and an optional catch-up block. A mock day replaces the blocks with a 150-minute sitting, 70 minutes of review and 20 minutes of logging. At two hours a day, use 10/55/25/20/10 minutes and spread the timetable over more calendar days. Reserve a separate 150-minute slot on a weekend for each full mock.
+**Every Thursday** use 10 minutes to check notices, 45 for unfinished work or the weekly checkpoint, 25 for a selected drill, 20 for language and 20 for review. A missed day never makes tomorrow a four-hour day. Mark it Moved and use Thursday for the hardest unfinished task. If more is pending, replace a lower-priority repeat or move the finish date.
 
-## The 10-week sequence
+**Tests have their own blocks.** Follow the times in [Timetable.csv](Timetable.csv) in place of the regular routine. The two-day rehearsals measure accuracy and section pacing. They cannot test 150 minutes of uninterrupted concentration. Keep the matching key closed until part two is complete.
 
-| Week | CS emphasis | How you know it stuck |
-|---|---|---|
-| 1 | Diagnostic, number systems, digital logic, computer organization | Work conversions, K-maps, counters and error codes without notes. |
-| 2 | C, arrays, recursion, linked structures, stacks, queues, hashing, trees, sorting | Trace small programs and data structures by hand under time. |
-| 3 | Algorithm analysis, graphs, dynamic programming, DBMS, SQL and transactions | Solve recurrence, graph, key/normalization and SQL output questions. |
-| 4 | OS, memory, files and networks | Compute waiting times and page faults. Subnet correctly and locate a protocol in its layer. |
-| 5 | C++ OOP, software engineering, web | Trace lifetime and dispatch. Recognize process/estimation/testing models and explain browser-to-database flow. |
-| 6 | Theory of computation, IoT, AI and e-commerce | Classify formal languages, contrast protocols and solve small search/logic problems. |
-| 7 | Multimedia and XI–XII C++, Python, SQL and network review | First full TRE sitting. Convert each repeat mistake into a short drill. |
-| 8 | First clean STET mock and a second TRE mock | Compare confidence to accuracy and rebalance study time. |
-| 9 | Rank-focused mixed practice, second clean STET mock and TRE pacing | Track net score, zero omissions and high-confidence errors. |
-| 10 | Final fresh mocks and targeted consolidation | Meet targets across several fresh sittings, then follow maintenance or taper. |
+## Weekly plan
 
-After Week 10, repeat a maintenance week until the exam dates are firm. Do two 60–90-minute mixed CS sessions, one GS/qualifying-language session, one teaching/other-skills session and one timed test with review. Alternate full STET and TRE every other week. When **STET is within 21 days**, shift 30 minutes per day into pedagogy and other skills and keep two GS blocks weekly. When **TRE is within 21 days and STET eligibility is in hand**, shift 30 minutes from the STET block to TRE scoring practice. In the final 48 hours use brief recall, one light drill, exam logistics and sleep.
+| Week | Dates | Focus | Thursday checkpoint |
+|---|---|---|---|
+| 1 | 1 Jan 2027 – 7 Jan 2027 | Baseline, number systems and Boolean logic | Check all three baseline scores. Redo six conversions and two K-maps. |
+| 2 | 8 Jan 2027 – 14 Jan 2027 | Circuits, memory and architecture | Trace one counter and two addressing modes. Compare RAM and ROM. |
+| 3 | 15 Jan 2027 – 21 Jan 2027 | C and C++ basics, recursion and lists | Trace one recursive call tree and a linked-list deletion. |
+| 4 | 22 Jan 2027 – 28 Jan 2027 | Stacks, queues, hashing, sorting and trees | Trace a circular queue, hash collision and AVL rotation. |
+| 5 | 29 Jan 2027 – 4 Feb 2027 | Algorithms and graphs | Solve a recurrence, trace BFS and find a minimum spanning tree. |
+| 6 | 5 Feb 2027 – 11 Feb 2027 | Relational design, SQL and transactions | Normalize a table, trace a join and check a schedule. |
+| 7 | 12 Feb 2027 – 18 Feb 2027 | Operating systems | Compute waiting times and page faults. Check a deadlock example. |
+| 8 | 19 Feb 2027 – 25 Feb 2027 | Networking and core checkpoint | Subnet two networks and compare layers. Retest the checkpoint errors. |
+| 9 | 26 Feb 2027 – 4 Mar 2027 | C++ OOP and software design | Trace construction and dispatch. Check the C++ school drill. |
+| 10 | 5 Mar 2027 – 11 Mar 2027 | Testing, web programming and files | Trace an HTTP exchange and design three boundary tests. |
+| 11 | 12 Mar 2027 – 18 Mar 2027 | Automata, grammars and computability | Convert an NFA and trace one PDA. Explain a halting example. |
+| 12 | 19 Mar 2027 – 25 Mar 2027 | IoT, AI and e-commerce | Recall protocol uses, trace A* and outline an EDI transaction. |
+| 13 | 26 Mar 2027 – 1 Apr 2027 | Multimedia and Bihar and NCERT school review | Check the 15-unit list. Work one C++ file trace and one SQL output. |
+| 14 | 2 Apr 2027 – 8 Apr 2027 | Coverage audit and TRE 3 Set E | Review losses by section and spot any unintended blanks. |
+| 15 | 9 Apr 2027 – 15 Apr 2027 | STET 9 November and core repairs | Compare teaching vs other skills errors. Rework missed SQL. |
+| 16 | 16 Apr 2027 – 22 Apr 2027 | Systems revision and TRE 2 Set A | Check C++ errors. Compare confidence with actual marks. |
+| 17 | 23 Apr 2027 – 29 Apr 2027 | Timed sections and STET 7 November | Identify the largest repeated loss across both 2026 papers. |
+| 18 | 30 Apr 2027 – 6 May 2027 | Applied topics and TRE 1 Set A | Recompute comparable scores using each paper’s available marks. |
+| 19 | 7 May 2027 – 13 May 2027 | TRE 4 format rehearsal and core review | Check language net, unintended blanks and the two weakest domains. |
+| 20 | 14 May 2027 – 20 May 2027 | STET 2025, final review and next cycle | Compare first and last fresh scores. Plan the next seven days around actual deadlines. |
+
+**After 20 May.** If the exams are still ahead, repeat one week at a time. Use four ordinary days for the weakest units, two days for a split paper and one for corrections. Record whether questions were seen before. Within three weeks of STET, use 15 of the daily 25 GS minutes for teaching on four days each week. Once STET is secured, use the teaching block for TRE. Keep the last 48 hours before a real exam light.
 
 ## How to raise a TRE score
 
@@ -54,11 +76,11 @@ After Week 10, repeat a maintenance week until the exam dates are firm. Do two 6
 
 **Practise selecting the method.** Study one worked example, solve a nearby case without notes, then mix it with confusable problems. For CS, swap page replacement policies, locking versus commit protocols, or an indexing query for a normalization question. For factual units, test paired distinctions such as MP3 versus MIDI and RFID versus Zigbee. Mark a topic secure after two fresh, spaced checks with about 80% or better and a clear explanation for the common wrong answer.
 
-**Use the current response rule in every TRE-style rehearsal.** The TRE 4 advertisement specifies four answer choices A–D, E for an intentional skip, and a one-third deduction for a wrong answer or a row left entirely blank. Mark one option per row. For a one-mark question the expected value of answering at confidence p is `p − (1−p)/3`; mathematically it breaks even at 25%. With four equally plausible choices a blind guess adds variance with zero expected gain. A genuinely eliminated option improves the odds. Track outcomes by confidence band to see whether elimination works for you. The printed E in TRE 1–3 is a substantive option that may be correct. Use `SKIP` as a separate simulation code on old papers and count those old papers using their final keys as well. [TRE 4 advertisement, pp. 14–16](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-152026-TRE-4.0_BPSC-20260922-dbsf04.pdf)
+**Use the TRE 4 response rule for simulations.** The TRE 4 advertisement specifies four answer choices A–D, E for an intentional skip, and a one-third deduction for a wrong answer or a row left entirely blank. Mark one option per row. For a one-mark question the expected value of answering at confidence p is `p − (1−p)/3`; mathematically it breaks even at 25%. With four equally plausible choices a blind guess adds variance with zero expected gain. A genuinely eliminated option improves the odds. Track outcomes by confidence band to see whether elimination works for you. The printed E in TRE 1–3 is a substantive option that may be correct. Use `SKIP` as a separate simulation code on old papers and count those old papers using their final keys as well. [TRE 4 advertisement, pp. 14–16](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-152026-TRE-4.0_BPSC-20260922-dbsf04.pdf)
 
-**Rehearse two passes and a complete sheet.** A starting budget is 25 minutes for language, 35 for GS and 75 for CS, with 15 minutes to resolve flagged items and audit rows. Adjust after two mocks. Answer dependable questions first. If you have made no progress after around 60–90 seconds, flag the row and return on pass two. Check question-to-row alignment at block boundaries and fill E for remaining skips under the current rule. For STET, the 2026 advertisement specifies no direct penalty for wrong answers and explains how normalization affects qualification. Track raw accuracy and use the applicable official instructions for each sitting. [STET 2026 notice, p. 8](Syllabi/STET-2026-Portal-Advertisement.pdf#page=8)
+**At the actual 150-minute exam**, if the TRE 4 format still applies, a starting budget is 25 minutes for language, 35 for GS and 75 for CS, with 15 minutes to resolve flagged items and audit rows. Adjust after two mocks. For the split rehearsals, use 70 minutes for language and GS and 80 for CS, including the final row checks. Answer dependable questions first. If you have made no progress after around 60–90 seconds, flag the row and return on pass two. Check question-to-row alignment at block boundaries and fill E for remaining skips under the current rule. For STET, the 2026 advertisement specifies no direct penalty for wrong answers and explains how normalization affects qualification. Track raw accuracy and use the applicable official instructions for each sitting. [STET 2026 notice, p. 8](Syllabi/STET-2026-Portal-Advertisement.pdf#page=8)
 
-**Use practice targets.** First reach 85/120 TRE net, then target at least 95/120 across three fresh papers. A stretch split is 68/80 CS and 32/40 GS. For qualifying language aim for around 18/30 in practice, above the stated 30% floor. For STET, 110/150 raw is a useful initial readiness target. These targets are for practice. Historic recruitment cutoffs, normalization, category and vacancies make future outcomes uncertain. Also track two process measures, zero unintended blanks on TRE-style sheets and fewer than five high-confidence errors per full paper.
+**Use practice targets.** First reach 85/120 TRE net, then target at least 95/120 across three fresh papers. A stretch split is 68/80 CS and 32/40 GS. For qualifying language aim for around 18/30 in practice, above the stated 30% floor. For STET, 110/150 raw is a useful initial readiness target. These targets are for practice. Historic recruitment cutoffs, normalization, category and vacancies make future outcomes uncertain. Also track two process measures, zero unintended blanks on TRE-style sheets and fewer than five high-confidence errors per completed paper.
 
 ## What to keep and what to cut
 
@@ -71,4 +93,4 @@ See **Past-Papers/Mock-playbook.md** for the order to take the papers, the scori
 
 ## Your first check-in
 
-After Day 1, bring back your three raw scores (CS /45, GS /20 and teaching/skills /15), the time spent on each set and three misses you can explain. I’ll use those scores and the causes of the misses to adjust the first four weeks. After each full mock, bring the section scores, number of high-confidence misses and any unintended blanks.
+After Day 1, bring back your three raw scores (CS /20, GS /10 and teaching/skills /10), the time spent on each set and three misses you can explain. I’ll use those scores and the causes of the misses to adjust the first four weeks. After each completed paper, bring the section scores, number of high-confidence misses and any unintended blanks.

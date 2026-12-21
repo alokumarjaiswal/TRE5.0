@@ -8,7 +8,9 @@ The picks prioritize published scope, practice quality, accessibility and the le
 - **NCERT Class XII.** All 13 chapters from [DIKSHA](https://diksha.gov.in/play/collection/do_31337746489341542413035) are included. Use [CBSE 083, 2026–27](CBSE-CS-083-Class-XI-XII-2026-27.pdf) for supplementary Python practice. BPSC’s own advertisement controls recruitment scope.
 - **Videos and web lessons:** NPTEL and browser-based lessons have provider links. The MIT OCW theory of computation bundle contains the downloadable course site. Extract the ZIP and open its index file. Embedded videos may require an internet connection.
 - **Multimedia:** The Springer textbook listing and preview are available. The full multimedia book is available through publisher or library access.
-- **Extra question drills:** The official GATE CS1 question paper and key are included for selected logic, DSA, DB, OS and networks practice. Focus on overlaps and preserve Bihar papers for full mocks. The STET teaching/other-skills 200-PYQ PDF is a vendor compilation for extra questions. Check its answers against the primary pedagogy reference and actual STET keys. [Official GATE archive](https://gate2026.iitg.ac.in/download.html)
+- **2026 GATE drills.** Use [CS1](GATE-chapter-drills/2026-CS1.pdf) and [its key](GATE-chapter-drills/2026-CS1-key.pdf), or [CS2](GATE-chapter-drills/2026-CS2.pdf) and [its key](GATE-chapter-drills/2026-CS2-key.pdf). The Thursday sessions specify the question numbers. GATE includes multiple-select and numerical questions, so use it for learning and keep its scores separate. The 2025 paper remains available for extra practice. [Official archive](https://gate2026.iitg.ac.in/QPs-answer-keys.html)
+- **Maths seen in 2026 STET.** Use [MIT Mathematics for Computer Science](Mathematics-for-Computer-Science-MIT.pdf) selectively. Read §4.1 on sets, §13.3 on Euler’s formula, §§15.3 and 15.6 on counting, §15.9 on inclusion-exclusion and chapter 17 on probability. These are short review drills. [MIT source](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf)
+- **Extra checks.** For a binary operation, an identity leaves every element unchanged from either side. An inverse returns the identity when combined with its partner on either side. A function differentiable at a point is continuous there. The absolute-value function at zero shows why the converse fails. For teaching, use the 200-question practice compilation for drills and the pedagogy source below to check explanations.
 
 ## Core Computer Science
 
@@ -32,10 +34,10 @@ The picks prioritize published scope, practice quality, accessibility and the le
 ## School-level Computer Science
 
 - **Bihar XI–XII topics.** Use the [SCERT Bihar curriculum extract](Bihar-school-CS/Bihar-XI-XII-Computer-Science-extract.pdf) for the state school topics. Check XI on extract pp. 3–6, XII on pp. 6–9. These correspond to printed pages 131–137. Use LearnCpp from unit 9 above to trace arrays and strings, pointers, object lifetime, inheritance and file operations.
-- **Bihar school drills.** Open the [2027 BSEB Intermediate model paper, pp. 14–18](Bihar-school-CS/BSEB-Intermediate-2027-Computer-Science-Model-Paper.pdf#page=14). On Day 30 attempt Q39–44 on C++. Watch the wording in Q42 and Q44. In valid C++, `try` starts the protected block, `catch` handles a thrown exception and `const` is lowercase. On Day 45 do Q45–52 on stack operations, SQL, records and Boolean values. Then trace a stack by hand and write a filtered SQL query. Reserve official BPSC booklets for full mocks.
-- **Class XI foundations.** Day 2 · [Ch. 2, Encoding Schemes and Number System](NCERT-Class-XI/02-Encoding-Schemes-and-Number-System.pdf). Day 6 · [Ch. 1, Computer System](NCERT-Class-XI/01-Computer-System.pdf). Day 8 · [Ch. 4, Introduction to Problem Solving](NCERT-Class-XI/04-Introduction-to-Problem-Solving.pdf). Day 39 · [Ch. 3, Emerging Trends](NCERT-Class-XI/03-Emerging-Trends.pdf).
-- **Class XI Python and ethics.** Day 44 · NCERT XI chapters 5–10 on expressions, control flow, functions and collections, then [chapter 11](NCERT-Class-XI/11-Societal-Impact.pdf) for societal impact. Predict output before running code.
-- **Class XII practice.** Day 45 · NCERT XII chapters 1–4 on exceptions, files, stacks and queues, 8–9 on [databases](NCERT-Class-XII/08-Database-Concepts.pdf) and [SQL](NCERT-Class-XII/09-Structured-Query-Language-SQL.pdf), and 10–12 on networks, data communication and security. Use the review time for gaps found in the earlier core units.
+- **Bihar school drills.** Open the [2027 BSEB Intermediate model paper, pp. 14–18](Bihar-school-CS/BSEB-Intermediate-2027-Computer-Science-Model-Paper.pdf#page=14). On Day 60 attempt Q39–44 on C++. Watch the wording in Q42 and Q44. In valid C++, `try` starts the protected block, `catch` handles a thrown exception and `const` is lowercase. On Day 90 do Q45–52 on stack operations, SQL, records and Boolean values. Then trace a stack by hand and write a filtered SQL query. Reserve official BPSC booklets for full mocks.
+- **Class XI foundations.** Day 3 · [Ch. 2, Encoding Schemes and Number System](NCERT-Class-XI/02-Encoding-Schemes-and-Number-System.pdf). Day 12 · [Ch. 1, Computer System](NCERT-Class-XI/01-Computer-System.pdf). Day 15 · [Ch. 4, Introduction to Problem Solving](NCERT-Class-XI/04-Introduction-to-Problem-Solving.pdf). Day 78 · [Ch. 3, Emerging Trends](NCERT-Class-XI/03-Emerging-Trends.pdf).
+- **Class XI Python and ethics.** Day 88 · NCERT XI chapters 5–10 on expressions, control flow, functions and collections, then [chapter 11](NCERT-Class-XI/11-Societal-Impact.pdf) for societal impact. Predict output before running code.
+- **Class XII practice.** Day 90 · NCERT XII chapters 1–4 on exceptions, files, stacks and queues, 8–9 on [databases](NCERT-Class-XII/08-Database-Concepts.pdf) and [SQL](NCERT-Class-XII/09-Structured-Query-Language-SQL.pdf), and 10–12 on networks, data communication and security. Use the review time for gaps found in the earlier core units.
 
 ## Overlapping TRE and STET skills
 
@@ -44,15 +46,15 @@ The picks prioritize published scope, practice quality, accessibility and the le
 
 ## TRE General Studies
 
-- **General science · Khan Academy · Science.** Use foundational physics, chemistry and biology. Prioritize units, energy/electricity, common materials, environment, health and everyday examples. **Access.** Online lessons and exercises. [Publisher page](https://www.khanacademy.org/science)
+- **General science · BBC Bitesize · KS3 Science.** Review short lessons on motion, electricity, heat, materials, health and nutrition. Check units, formulas and everyday examples with the topic quizzes. [Publisher page](https://www.bbc.co.uk/bitesize/subjects/zng4d2p)
 - **Indian National Movement · Britannica · Indian Independence Movement.** Make a dated timeline through early nationalism, Gandhi, mass movements and independence. Test dates through actual BPSC GS sets. **Access.** Online reference. [Publisher page](https://www.britannica.com/topic/Indian-Independence-Movement)
 - **Champaran and Bihar context · East Champaran district administration · History.** Use the district account to place Champaran Satyagraha in the national movement. Distinguish the event, date, cause and participants. **Access.** Online official reference. [Publisher page](https://eastchamparan.nic.in/history/)
-- **Geography · Britannica · India geography.** Start at Relief, then use drainage, climate, soils, agriculture and population in the same country reference. Trace rivers and regions onto a blank map. **Access.** Online reference. [Publisher page](https://www.britannica.com/place/India/Relief)
+- **Geography · Britannica · India geography.** Start at Relief, then use drainage, climate, soils, agriculture and population in the same country reference. Trace rivers and regions onto a blank map. **Access.** Online reference. [Publisher page](https://www.britannica.com/place/India#ref46359)
 
 ## STET teaching and skills
 
 - **Art of Teaching · Seifert and Sutton · Educational Psychology.** Use learning, learner differences, motivation, management, instructional planning, assessment and evaluation chapters. Tie answers to the 12 BSEB syllabus bullets. **Access.** Educational-Psychology-Seifert-Sutton.pdf plus separate STET-style practice compilation. [Publisher page](https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf)
-- **Environmental science · Khan Academy · AP/College Environmental Science.** Select ecosystems, biodiversity, resources, pollution and conservation. Use basic lessons and chapter quizzes. **Access.** Online lessons and exercises. [Publisher page](https://www.khanacademy.org/science/ap-college-environmental-science)
+- **Environmental science · Matthew R. Fisher · Environmental Biology.** Use the [offline book](Environmental-Biology.pdf) for ecosystems, biodiversity, resources, conservation and pollution. Attempt the chapter quizzes before the end key. [Publisher page](https://openoregon.pressbooks.pub/envirobiology/)
 - **Logical reasoning · IndiaBIX · Logical Reasoning.** Practise series, analogy, classification, deduction, syllogisms, and statements/assumptions. Time short mixed sets. **Access.** Online practice. [Publisher page](https://www.indiabix.com/logical-reasoning/questions-and-answers/)
 
 ## TRE qualifying language
@@ -63,7 +65,7 @@ The picks prioritize published scope, practice quality, accessibility and the le
 ## Primary mock sources
 
 - **TRE Classes 11–12 CS · BPSC Question Booklets + final answer keys.** Start with TRE 3 Set E, then TRE 2 Set A, then TRE 1 Set A. Keep exact historical and separate TRE 4 scoring. **Access.** Past-Papers/ with official booklets and keys. [Publisher page](https://bpsc.bihar.gov.in/question-booklets/)
-- **STET Paper II Computer Science · Actual 2026 CS Paper II · Adda247 response-sheet mirrors.** Sit the clean 9 Nov and 7 Nov Shift 1 practice copies. Score using the matching separate key. Use the 2025 shifts for more distinct practice. **Access.** Past-Papers/ contains original and answer-hidden 2026 PDFs. [Publisher page](https://www.adda247.com/teaching-jobs-exam/bihar-stet-question-paper-2026/)
+- **STET Paper II Computer Science · Actual 2026 CS Paper II · Adda247 response-sheet mirrors.** Sit the clean 9 Nov and 7 Nov Shift 1 practice copies. Score using the matching separate key. Use the answer-hidden 4 Nov 2025 Shift 2 English paper for the third rehearsal. **Access.** Past-Papers/ contains original and answer-hidden 2025 and 2026 PDFs. [Publisher page](https://www.adda247.com/teaching-jobs-exam/bihar-stet-question-paper-2026/)
 
 ## Online CBT practice
 

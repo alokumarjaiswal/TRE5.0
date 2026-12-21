@@ -2,9 +2,11 @@
 
 Prepared 4 December 2026 for a creamy-layer OBC candidate, age 23, B.Tech CSE (2026), Bihar native with CISCE schooling outside Bihar. Rewritten after checking the earlier guide against BPSC Advt 15/2026 and its notices, a Finance Department order, Bihar teacher service rules, and past BPSC results. Labels: **Verified** (read in an official document), **Secondary** (news or coaching site, not confirmed), **Inferred** (my reasoning from verified facts), **Speculative** (judgment on weak evidence).
 
+**Planning update · 21 December 2026 IST.** The preparation calendar now starts on 1 January 2027. The earlier personal profile, salary estimates and recruitment figures describe the original analysis. Check the active notification for new rules, eligibility and dates.
+
 ## 1. What changed from the earlier guide
 
-- **TRE 4.0 is closed to you.** Applications closed on 3 November 2026 (fee deadline 2 November) and no reopening notice was found. STET 2026 applications also closed in September. Your realistic route is STET 2027, then TRE 5.0. (Verified for TRE 4.0.)
+- **TRE 4.0 is closed to you.** Applications closed on 3 November 2026 (fee deadline 2 November) and no reopening notice was found. STET 2026 applications also closed in September. Check the next available Paper II cycle and the certificate deadline for the recruitment you enter. (Verified for TRE 4.0.)
 - **One exam, no prelims.** Advt 15/2026 (22 Sept 2026) cancelled Advt 14/2026, which had a prelims. The exam is a single 150-question paper with no interview. (Verified.)
 - **Option E rule.** Every question has five options, A to E. Choose E to skip. Leaving all five unmarked is penalised like a wrong answer. (Verified.)
 - **Age limits and attempts.** Minimum age 21, maximum 37 for unreserved men, and at most five attempts. The old guide omitted these. (Verified.)
@@ -12,7 +14,7 @@ Prepared 4 December 2026 for a creamy-layer OBC candidate, age 23, B.Tech CSE (2
 - **CISCE certificates need checking.** The advertisement accepts Class 10 and 12 certificates from a Central or State government board or an equivalent. I could not verify how BPSC treats CISCE. (Unverified.)
 - **Far fewer posts than in past rounds.** Computer Science posts fell from 8,395 (TRE 1) to 407 (TRE 4). (Verified.)
 - **Salary is only partly verified.** Base pay and DA are confirmed; HRA, medical allowance and NPS are not. (See section 10.)
-- **Result timing.** The STET 2025 result came on 5 January 2026, so expect STET results roughly in January, not November or December. (Secondary.)
+- **Result timing.** Previous results do not establish the next publication date. Check the exam portal for the correct year.
 
 ## 2. Your profile and eligibility
 
@@ -35,7 +37,7 @@ Assumptions I made: you are male (women have a 35% quota and different cut-offs 
 - **STET 2026:** Applications closed 22 September and the exam ran from 25 October with some dates rescheduled. No result or Computer Science statistics were found. (Secondary.)
 - **TRE 4.0 (Advt 15/2026):** 33,320 posts after the 29 September corrigendum, which added 493 Class 9 to 10 and 439 Class 11 to 12 posts. All 439 added Class 11 to 12 posts are in language subjects, so Computer Science stays at 407. No exam date has been announced. (Verified.)
 - **TRE 5.0:** No notification and no date. Earlier reports mentioned about 50,000 further posts and a STET before TRE 5.0. (Secondary.)
-- **STET 2027:** Expected pattern is a notification around August, since the 2026 notification came on 14 August. (Inferred.)
+- **Next STET.** No verified 2027 exam date guided this schedule. Check application windows each Thursday.
 
 ## 4. BPSC TRE rules, Classes 11 to 12 (Advt 15/2026)
 
@@ -92,17 +94,7 @@ Cut-offs appear to be on the 120-mark merit scale (Inferred). Fill rates are at 
 
 ## 7. Your chances
 
-Nobody can compute a reliable probability. My rough estimate is **about 1 in 8, with a plausible range of 1 in 15 to 1 in 4** (Speculative, low confidence).
-
-1. **Pass STET Paper II in 2027:** about 70 to 85% with a solid plan.
-2. **A TRE 5.0 with Computer Science posts that you can apply to by about 2028:** about 50 to 60%.
-3. **Place high enough on merit:** about 25 to 35%. Posts have fallen about 95% since TRE 1 while the pool of STET qualifiers has grown.
-
-Multiplying gives roughly 12%. Each factor is my judgment, so change them if your information differs.
-
-**Working against you:** no caste reservation, no access to the 40% pool, a younger age in ties, guest teachers' bonus marks, and few posts.
-
-**Working for you:** a strong degree, time to prepare, and the TRE 3 unreserved cut-off of only 72.
+Earlier rough odds depended on hypothetical dates, vacancies and the applicant pool. Those figures cannot establish an individual probability of selection. Track actual eligibility, the next subject roster, the net score on fresh GS and CS papers, and language qualification. Compare historical scores with their original denominators and marking rules.
 
 ## 8. Syllabus
 
@@ -113,33 +105,14 @@ BSEB specifies the honours-level syllabus in force at Bihar’s state universiti
 - **STET teaching and other skills:** Bloom's taxonomy, teaching methods, lesson planning, assessment, ICT in teaching; plus general knowledge, environmental science, arithmetic and reasoning.
 - **TRE general studies:** elementary mathematics, general awareness, general science, Indian national movement, geography.
 
-## 9. Study plan for 2027
+## 9. Study plan starting 1 January 2027
 
-For daily work follow the [70-day timetable](TRE5.0-Study-Pack/START-HERE.md). The monthly outline below is a longer review plan.
+Use the [20-week plan](TRE5.0-Study-Pack/START-HERE.md) and [dated timetable](TRE5.0-Study-Pack/Timetable.csv) until 20 May 2027. Check application windows at the outset and during weekly reviews.
 
-| Month | Technical focus |
-| --- | --- |
-| January | Digital Logic, Computer Organization |
-| February | Data structures, algorithms and C++ OOP |
-| March | DBMS, Operating Systems |
-| April | Networks, Theory of Computation, Software Engineering |
-| May | Web, AI, IoT, E-Commerce, Multimedia |
-| June | Revision, previous-year questions, mocks |
-| July onward | Mocks, weak areas, watch for notices |
-
-Sample 4-hour day: 120 minutes of Computer Science, 60 of MCQs and past papers, 30 of teaching aptitude, 30 of general studies and language.
-
-**Targets (goals, not predictions):**
-
-- **STET:** pass mark 75 of 150. Aim for 110 or more.
-- **TRE:** aim for 95 or more of 120 after the one-third penalty. Treat 80 as a minimum. Language needs at least 9 of 30.
-- **Option E strategy:** a blind guess among four options is worth zero in expectation. Answer when you can eliminate at least one option, otherwise choose E. This follows from the one-third rule.
-- **Use the TRE 4.0 paper** when it is held as the best preview of TRE 5.0.
-
-**Likely timeline (all Inferred or Speculative):**
-
-- STET 2027 notification around August 2027, exam in October to November, result around January 2028.
-- TRE 5.0 notification: unknown, possibly late 2027 or 2028.
+- On ordinary days spend 10 minutes on recall, 60 on CS, 25 on GS or language, 20 on teaching and other skills and 5 on corrections.
+- Weeks 1–8 cover the technical core. Weeks 9–13 finish applied topics, theory, Bihar C++ and NCERT Python. Weeks 14–20 include timed papers and repairs. Thursday is the weekly review day.
+- Each rehearsal spans two study days to keep every day at 120 minutes. [Paper order and keys](TRE5.0-Study-Pack/Past-Papers/Mock-playbook.md)
+- Use 110/150 raw STET, 95/120 net TRE and 18/30 language as practice goals. Compare scores against the actual available marks. Check new notices before assuming that scoring rules will carry over.
 
 ## 10. Salary
 
@@ -164,19 +137,19 @@ Illustrative arithmetic only: basic Rs 32,000 plus DA at 63% (Rs 20,160) plus HR
 1. Write to BPSC asking whether ISC/ICSE certificates satisfy the Class 10 and 12 requirement, and keep the reply.
 2. Get the university's CGPA-to-percentage certificate.
 3. Confirm your residence certificate is valid and in your name.
-4. Prepare for STET 2027 using the plan above.
+4. Prepare for the next available STET sitting and confirm the certificate deadline for the relevant TRE round.
 5. Watch bpsc.bihar.gov.in for the TRE 4.0 exam date, then use that paper as practice.
-6. Watch bsebstet.org for the STET 2026 result and the STET 2027 notification.
+6. Check the [BSEB board](https://biharboardonline.com/) and [STET portal](https://stetregistration.cbrt.co.in/) for the correct exam year.
 7. Optionally, file an RTI request with the Education Department for how many Computer Science teachers joined in past rounds. I have not checked the current procedure.
 8. Keep a backup career track in case TRE 5.0 posts are few or delayed.
 
 ## 13. What remains unverified, and sources
 
-- The 2026 portal notice is verified. This syllabus update did not check results.
+- The 2026 portal notice is verified. The result link on bsebstet.org still identified 2025 at the recheck. I could not verify a 2026 result there.
 - The remaining syllabus gaps are a 2026 STET CS unit list, a statewide TRE 4 CS chapter list and the TRE 5 syllabus.
 - HRA, medical allowance and the pension rate are unconfirmed, and so is DA applicability.
 - Result counts for past rounds come from BPSC result PDFs that I did not read myself; I checked posts, carryover and one cut-off table.
 - I did not read pages 6 and 18 to 24 of Advt 15/2026.
 - No data was found on teachers who joined, or on TRE applicants by subject.
 
-**Official sources:** BPSC https://bpsc.bihar.gov.in/ (Advt 15/2026 and corrigendum of 29 Sept 2026, extension notice, Advt 26/2023, 27/2023, 22/2024); BSEB https://secondary.biharboardonline.com/ and https://bsebstet.org/; STET registration https://stetregistration.cbrt.co.in/; Bihar residence certificates https://serviceonline.bihar.gov.in/. Bihar Finance Department resolution of 12 November 2026 (DA at 63%), Education Department notification 2128 of 5 August 2025, and the Bihar teacher service rules (2023 and the 2024 amendment). Always prefer the latest official notice over any guide, including this one.
+**Official sources:** BPSC https://bpsc.bihar.gov.in/ (Advt 15/2026 and corrigendum of 29 Sept 2026, extension notice, Advt 26/2023, 27/2023, 22/2024); BSEB https://biharboardonline.com/ and https://bsebstet.org/; STET registration https://stetregistration.cbrt.co.in/; Bihar residence certificates https://serviceonline.bihar.gov.in/. Bihar Finance Department resolution of 12 November 2026 (DA at 63%), Education Department notification 2128 of 5 August 2025, and the Bihar teacher service rules (2023 and the 2024 amendment). Always prefer the latest official notice over any guide, including this one.
